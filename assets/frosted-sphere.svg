@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs>
+<radialGradient id="s" cx="36%" cy="25%" r="79%"><stop stop-color="#a2a9b0"/><stop offset=".19" stop-color="#7f878f"/><stop offset=".48" stop-color="#5a626a"/><stop offset=".7" stop-color="#3d464e"/><stop offset=".91" stop-color="#6e767f"/><stop offset="1" stop-color="#a8b1b9"/></radialGradient>
+<radialGradient id="key" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(107 108) rotate(-48) scale(99 49)"><stop stop-color="#f8fafc" stop-opacity=".88"/><stop offset=".37" stop-color="#e2e6ea" stop-opacity=".62"/><stop offset="1" stop-color="#f8fafc" stop-opacity="0"/></radialGradient>
+<radialGradient id="dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(273 195) rotate(-22) scale(147 83)"><stop stop-color="#05070a" stop-opacity=".55"/><stop offset="1" stop-color="#05070a" stop-opacity="0"/></radialGradient>
+<radialGradient id="fill" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(272 333) rotate(-45) scale(160 70)"><stop stop-color="#f8fafc" stop-opacity=".52"/><stop offset="1" stop-color="#cbd5e1" stop-opacity="0"/></radialGradient>
+<radialGradient id="rim" cx="50%" cy="50%" r="50%"><stop offset=".74" stop-color="#f8fafc" stop-opacity="0"/><stop offset=".92" stop-color="#cbd5e1" stop-opacity=".10"/><stop offset="1" stop-color="#f8fafc" stop-opacity=".52"/></radialGradient>
+<linearGradient id="stripe" x1=".18" y1="0" x2=".85" y2="1"><stop stop-color="#f8fafc" stop-opacity=".14"/><stop offset=".44" stop-color="#8e96a4" stop-opacity="0"/><stop offset=".57" stop-color="#CBD5E1" stop-opacity=".11"/><stop offset=".7" stop-color="#8e96a4" stop-opacity="0"/></linearGradient>
+</defs>
+<circle cx="200" cy="200" r="199" fill="url(#s)"/>
+<circle cx="200" cy="200" r="199" fill="url(#dark)"/>
+<circle cx="200" cy="200" r="199" fill="url(#key)"/>
+<circle cx="200" cy="200" r="199" fill="url(#stripe)"/>
+<circle cx="200" cy="200" r="199" fill="url(#fill)"/>
+<circle cx="200" cy="200" r="199" fill="url(#rim)" stroke="#CBD5E1" stroke-opacity=".38"/>
+</svg>

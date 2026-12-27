@@ -1,0 +1,10 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "downloadUrl": "https://github.com/geoguard-app/geoguard-app.github.io/releases/latest/download/app-direct-release.apk",
+  "sha256": "a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5",
+  "minSupportedVersionCode": 1,
+  "minSdk": 26,
+  "sizeBytes": 26702819,
+  "releaseNotes": "GeoGuard v1.0.0 (Direct): GPS spoofing and jamming protection plus built-in offline navigator (BETA: Mapsforge 0.25.0 Canvas 2D, BRouter v1.7.11, GeoNames 310,197 places). Fixes offline GeoNames asset loading, Navigator origin guard, independent mode restore, and resumable Europe pack downloader."
+}

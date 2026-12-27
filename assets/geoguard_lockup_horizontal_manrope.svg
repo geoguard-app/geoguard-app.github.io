@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 720" width="2400" height="720" role="img" aria-label="GeoGuard">
+  <rect width="2400" height="720" fill="#000000"/>
+  <g transform="translate(260, 150) scale(17.5)">
+    <path d="M12,3.4 A8.6,8.6 0 1,0 12,20.6 A8.6,8.6 0 1,0 12,3.4 Z" fill="none" stroke="#F8FAFC" stroke-width="2.1"/>
+    <g transform="rotate(45 12 12)">
+      <path d="M4.6,12 A7.4,3.6 0 0,0 19.4,12" fill="none" stroke="#F8FAFC" stroke-width="1.95" stroke-linecap="round"/>
+    </g>
+    <path d="M12,9.8 A2.2,2.2 0 1,0 12,14.2 A2.2,2.2 0 1,0 12,9.8 Z" fill="#F8FAFC"/>
+  </g>
+  <text x="760" y="458" fill="#F8FAFC" font-family="Manrope, sans-serif" font-size="278" font-weight="600" letter-spacing="-7">GeoGuard</text>
+</svg>
