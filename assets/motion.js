@@ -58,7 +58,12 @@
  function read(y){mob=(win.innerWidth||root.clientWidth)<=800;flat2D=(win.innerWidth||root.clientWidth)<=768||low;
    for(var k=0;k<scenes.length;k++){
      var O=scenes[k],b=O.s.getBoundingClientRect(),isTrack=has(O.track,'motion-track')||has(O.track,'proof-pin-track'),tb=isTrack?O.track.getBoundingClientRect():b;
-     O.top=(isTrack?tb.top:b.top)+y;O.h=b.height||b.bottom-b.top;O.w=b.width||b.right-b.left;O.th=tb.height||tb.bottom-tb.top;O.gap=Math.max(0,O.th-O.h);O.mapSize=O.map?O.map.clientWidth:0;O.pairSize=O.pair?O.pair.clientWidth:0;O.orbitSize=O.orbit?O.orbit.clientWidth:0;O.valid=O.h>0;O.lastP=-5;
+     O.top=(isTrack?tb.top:b.top)+y;O.h=b.height||b.bottom-b.top;O.w=b.width||b.right-b.left;O.th=tb.height||tb.bottom-tb.top;O.gap=Math.max(0,O.th-O.h);O.mapSize=O.map?O.map.clientWidth:0;O.pairSize=O.pair?O.pair.clientWidth:0;O.pairH=O.pair?O.pair.clientHeight:0;O.orbitSize=O.orbit?O.orbit.clientWidth:0;O.valid=O.h>0;O.lastP=-5;
+     if(O.pair&&O.pairSize>0&&O.pairH>0){
+       var pw=Math.floor(Math.min(O.pairSize*.48,O.pairH*.8*(520/897),300));
+       var phs=O.pair.getElementsByTagName('button');
+       for(var m=0;m<phs.length;m++){phs[m].style.width=pw+'px';phs[m].style.height='auto'}
+     }
    }resizeNeeded=false;
  }
  function clean(){
@@ -102,10 +107,10 @@
    transform(parts[0],trans(mx*-3,12*(1-E),0)+scale(low?1.07:1.035+E*.035));
    transform(parts[1],trans(mx*5,-(mob?28:19)*E,my*2)+scale(low?1.24:1.02+E*(mob?.22:.09)));
    if(n===2){
-     var g=S.pairSize||w*.4,spread=mob?g*.18:g*.17,shift=mob?53:88;
-     // Pair unfolds from a narrow central tower into the two real comparative views.
-     transform(parts[2],trans(spread*(1-a)+mx*-7,shift*(1-a),-84*(1-a))+rot(mix(21,1,a),mix(56,9,a),mix(-29,-7,a))+scale(mix(.75,1,a)));
-     transform(parts[3],trans(-spread*(1-a)+mx*8,-shift*.57*(1-a),-42*(1-a))+rot(mix(15,2,a),mix(-44,-7,a),mix(29,10,a))+scale(mix(.79,1,a)));
+     var g=S.pairSize||w*.4,spread=mob?g*.13:g*.15,shift=mob?24:40;
+     // Clean staggered 2D fan: exact 520:897 frames, zero Z-plane intersection.
+     transform(parts[2],trans(spread*(1-a)+mx*-6,shift*(1-a),0)+' rotate('+dg(mix(-13,-6,a))+')'+scale(mix(.9,1,a)));
+     transform(parts[3],trans(-spread*(1-a)+mx*7,-shift*.65*(1-a),0)+' rotate('+dg(mix(13,5,a))+')'+scale(mix(.92,1,a)));
      opacity(parts[4],.26+.74*a);transform(parts[4],trans(-w*.065*(1-a),16*(1-a),0)+scale(.88+.12*a,1));
    }
    if(n===3){
