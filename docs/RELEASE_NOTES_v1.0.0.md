@@ -6,7 +6,7 @@ GeoGuard protects any Android navigation app from GPS spoofing and jamming witho
 
 Website: [https://geoguard-app.github.io/](https://geoguard-app.github.io/) | Telegram: [https://t.me/geoguard_app](https://t.me/geoguard_app)
 
-> **Proprietary software:** Source code is closed and kept private. GitHub Releases publishes only signed APK binaries and checksums for users who prefer downloading outside Telegram.
+> **Proprietary software:** Source code is closed and kept private. GitHub Releases publishes only the signed **Direct** APK binary (`app-direct-release.apk`) and checksums for users who prefer downloading outside Telegram. The Play edition is reserved for Google Play.
 
 ## Release Artifacts
 
@@ -14,9 +14,7 @@ Signing certificate SHA-256: `e7539e1601383ec29f548ddcdeafeb44287cd9571a7c6502fb
 
 | Build | Package | Size (bytes) | SHA-256 | VirusTotal (`2026-12-27`) |
 |---|---|---|---|---|
-| Direct APK | `org.geoguard.direct` | `26,702,819` | `a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5` | [0 / 64 (21:59 UTC)](https://www.virustotal.com/gui/file/a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5) |
-| Play APK | `org.geoguard` | `25,816,974` | `849cfb0c9a48bdb5018f59e29f718d52272ba99cf39353f06ee83210531a462d` | [0 / 61 (22:02 UTC)](https://www.virustotal.com/gui/file/849cfb0c9a48bdb5018f59e29f718d52272ba99cf39353f06ee83210531a462d) |
-| Play AAB | `org.geoguard` | `29,684,705` | `c4f56c4ee1b412a7e2e4347f8d2deb23b049a24b5de6a5c090461bc73dbeef30` | Store upload bundle |
+| Direct APK (published here) | `org.geoguard.direct` | `26,702,819` | `a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5` | [0 / 64 (21:59 UTC)](https://www.virustotal.com/gui/file/a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5) |
 
 ## What's New in v1.0.0
 

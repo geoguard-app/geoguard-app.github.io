@@ -30,7 +30,7 @@
 
 ## Скачать и проверить (v1.0.0)
 
-Скачайте подписанный APK из [GitHub Releases (v1.0.0)](https://github.com/geoguard-app/geoguard-app.github.io/releases/latest) или напрямую: [app-direct-release.apk](https://github.com/geoguard-app/geoguard-app.github.io/releases/latest/download/app-direct-release.apk). Анонсы и обновления публикуются в [Telegram (@geoguard_app)](https://t.me/geoguard_app).
+Скачайте подписанный Direct APK из [GitHub Releases (v1.0.0)](https://github.com/geoguard-app/geoguard-app.github.io/releases/latest) или напрямую: [app-direct-release.apk](https://github.com/geoguard-app/geoguard-app.github.io/releases/latest/download/app-direct-release.apk). Анонсы и обновления публикуются в [Telegram (@geoguard_app)](https://t.me/geoguard_app). На GitHub публикуется только сборка **Direct**; сборка Play предназначена для Google Play.
 
 Поддерживаются смартфоны на Android от 8.0 до 16 (`minSdk 26`, `targetSdk 36`, `versionCode 1`, коммит `9c07980`).
 
@@ -42,7 +42,7 @@ e7539e1601383ec29f548ddcdeafeb44287cd9571a7c6502fbd08dbcc9017ea2
 | Сборка | Пакет | Размер (байт) | Контрольная сумма SHA-256 | VirusTotal |
 |---|---|---|---|---|
 | Direct APK | `org.geoguard.direct` | `26 702 819` | `a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5` | [0 / 64](https://www.virustotal.com/gui/file/a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5) |
-| Play APK | `org.geoguard` | `25 816 974` | `849cfb0c9a48bdb5018f59e29f718d52272ba99cf39353f06ee83210531a462d` | [0 / 61](https://www.virustotal.com/gui/file/849cfb0c9a48bdb5018f59e29f718d52272ba99cf39353f06ee83210531a462d) |
+| Play APK (только Google Play, на GitHub не публикуется) | `org.geoguard` | `25 816 974` | `849cfb0c9a48bdb5018f59e29f718d52272ba99cf39353f06ee83210531a462d` | [0 / 61](https://www.virustotal.com/gui/file/849cfb0c9a48bdb5018f59e29f718d52272ba99cf39353f06ee83210531a462d) |
 | Play AAB (пакет магазина) | `org.geoguard` | `29 684 705` | `c4f56c4ee1b412a7e2e4347f8d2deb23b049a24b5de6a5c090461bc73dbeef30` | Только для публикации в магазине |
 
 Проверить файл перед установкой:
