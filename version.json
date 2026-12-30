@@ -1,8 +1,8 @@
 {
   "versionCode": 5,
   "versionName": "1.1.0",
-  "downloadUrl": "https://github.com/geoguard-app/geoguard-app.github.io/releases/latest/download/app-direct-release.apk",
-  "apkUrl": "https://github.com/geoguard-app/geoguard-app.github.io/releases/latest/download/app-direct-release.apk",
+  "downloadUrl": "https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk",
+  "apkUrl": "https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk",
   "sha256": "6b7230c9f11ef2f2deb10ebc4b52eb230bab312fe63d75fad34dae2bc998f9fa",
   "minSupportedVersionCode": 1,
   "minSdk": 26,

@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/geoguard-app/geoguard-app.github.io/releases/latest"><strong>Download v1.1.0</strong></a> |
-  <a href="https://geoguard-app.github.io/">Website</a> |
+  <a href="https://github.com/navlock-app/navlock-app.github.io/releases/latest"><strong>Download v1.1.0</strong></a> |
+  <a href="https://navlock-app.github.io/">Website</a> |
   <a href="https://t.me/geoguard_app">Telegram</a> |
   <a href="#download-and-verify-v100">Checksums</a> |
   <a href="#direct-vs-play-builds">Direct vs Play</a> |
@@ -32,7 +32,7 @@
 
 ## Download and Verify (v1.1.0)
 
-Download the signed Direct APK (currently `v1.1.0`, displays NavLock on device) from [GitHub Releases (v1.1.0)](https://github.com/geoguard-app/geoguard-app.github.io/releases/latest) or directly via [app-direct-release.apk](https://github.com/geoguard-app/geoguard-app.github.io/releases/latest/download/app-direct-release.apk). Announcements are also posted on [Telegram (@geoguard_app)](https://t.me/geoguard_app). Only the **Direct** edition is published on GitHub Releases; the Play edition is reserved for Google Play.
+Download the signed Direct APK (currently `v1.1.0`, displays NavLock on device) from [GitHub Releases (v1.1.0)](https://github.com/navlock-app/navlock-app.github.io/releases/latest) or directly via [app-direct-release.apk](https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk). Announcements are also posted on [Telegram (@geoguard_app)](https://t.me/geoguard_app). Only the **Direct** edition is published on GitHub Releases; the Play edition is reserved for Google Play.
 
 Android 8.0 through 16 (`minSdk 26`, `targetSdk 36`, `versionCode 1`, commit `9c07980`).
 
@@ -104,7 +104,7 @@ NavLock is currently free to use with no ads. Optional voluntary support (USDT o
 
 ## Documentation & Support
 
-- Website: [https://geoguard-app.github.io/](https://geoguard-app.github.io/)
+- Website: [https://navlock-app.github.io/](https://navlock-app.github.io/)
 - Telegram channel: [https://t.me/geoguard_app](https://t.me/geoguard_app)
 - Russian documentation: [README.ru.md](README.ru.md)
 - Historical v1.1.0 changelog: [RELEASE_NOTES_v1.0.0.md](RELEASE_NOTES_v1.0.0.md)

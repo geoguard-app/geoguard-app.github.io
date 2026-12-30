@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/geoguard-app/geoguard-app.github.io/releases/latest"><strong>Скачать v1.1.0</strong></a> |
-  <a href="https://geoguard-app.github.io/ru/">Сайт</a> |
+  <a href="https://github.com/navlock-app/navlock-app.github.io/releases/latest"><strong>Скачать v1.1.0</strong></a> |
+  <a href="https://navlock-app.github.io/ru/">Сайт</a> |
   <a href="https://t.me/geoguard_app">Telegram</a> |
   <a href="#скачать-и-проверить-v100">Контрольные суммы</a> |
   <a href="#разница-между-direct-и-play">Direct против Play</a> |
@@ -32,7 +32,7 @@
 
 ## Скачать и проверить (v1.1.0)
 
-Скачайте подписанный Direct APK (сейчас это выпуск `v1.1.0`, отображает имя NavLock на устройстве) из [GitHub Releases (v1.1.0)](https://github.com/geoguard-app/geoguard-app.github.io/releases/latest) или напрямую: [app-direct-release.apk](https://github.com/geoguard-app/geoguard-app.github.io/releases/latest/download/app-direct-release.apk). Анонсы и обновления публикуются в [Telegram (@geoguard_app)](https://t.me/geoguard_app). На GitHub публикуется только сборка **Direct**; сборка Play предназначена для Google Play.
+Скачайте подписанный Direct APK (сейчас это выпуск `v1.1.0`, отображает имя NavLock на устройстве) из [GitHub Releases (v1.1.0)](https://github.com/navlock-app/navlock-app.github.io/releases/latest) или напрямую: [app-direct-release.apk](https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk). Анонсы и обновления публикуются в [Telegram (@geoguard_app)](https://t.me/geoguard_app). На GitHub публикуется только сборка **Direct**; сборка Play предназначена для Google Play.
 
 Поддерживаются смартфоны на Android от 8.0 до 16 (`minSdk 26`, `targetSdk 36`, `versionCode 1`, коммит `9c07980`).
 
@@ -104,7 +104,7 @@ apksigner verify --print-certs app-direct-release.apk
 
 ## Документация и обратная связь
 
-- Сайт: [https://geoguard-app.github.io/ru/](https://geoguard-app.github.io/ru/)
+- Сайт: [https://navlock-app.github.io/ru/](https://navlock-app.github.io/ru/)
 - Telegram-канал: [https://t.me/geoguard_app](https://t.me/geoguard_app)
 - Документация на английском: [README.md](README.md)
 - Исторический список изменений v1.1.0: [RELEASE_NOTES_v1.0.0.md](RELEASE_NOTES_v1.0.0.md)

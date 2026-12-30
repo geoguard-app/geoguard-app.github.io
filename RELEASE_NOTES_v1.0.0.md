@@ -6,7 +6,7 @@ First public release of **GeoGuard for Android** (`org.geoguard.direct` and `org
 
 GeoGuard checks raw GPS/GNSS readings for spoofing and jamming without root or ads, can pass a filtered position to another navigation app via Android's standard mock location API (compatibility depends on the target app and Android settings), and includes a built-in offline navigator in testing (BETA) for older Android hardware.
 
-Website: [https://geoguard-app.github.io/](https://geoguard-app.github.io/) | Telegram: [https://t.me/geoguard_app](https://t.me/geoguard_app)
+Website: [https://navlock-app.github.io/](https://navlock-app.github.io/) | Telegram: [https://t.me/geoguard_app](https://t.me/geoguard_app)
 
 > **Proprietary software:** Source code is closed and kept private. GitHub Releases publishes only the signed **Direct** APK binary (`app-direct-release.apk`) and checksums for users who prefer downloading outside Telegram. The Play edition is reserved for Google Play.
 
