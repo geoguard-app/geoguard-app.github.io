@@ -1,8 +1,10 @@
-# GeoGuard v1.0.0 (Feature Freeze)
+# GeoGuard v1.0.0 (Historical Release Notes)
+
+> **Renaming note:** This project is now named **NavLock**. These notes describe the currently published `v1.0.0` release, which was built before the rename and still displays `GeoGuard` on device. `NavLock 1.1` is in preparation and not published yet.
 
 First public release of **GeoGuard for Android** (`org.geoguard.direct` and `org.geoguard`) for Android 8.0 through 16 (`minSdk 26`, `targetSdk 36`, `compileSdk 36`, commit `9c07980`).
 
-GeoGuard protects any Android navigation app from GPS spoofing and jamming without root or ads, and introduces a built-in offline navigator (BETA) that runs even on older Android hardware.
+GeoGuard checks raw GPS/GNSS readings for spoofing and jamming without root or ads, can pass a filtered position to another navigation app via Android's standard mock location API (compatibility depends on the target app and Android settings), and includes a built-in offline navigator in testing (BETA) for older Android hardware.
 
 Website: [https://geoguard-app.github.io/](https://geoguard-app.github.io/) | Telegram: [https://t.me/geoguard_app](https://t.me/geoguard_app)
 
@@ -18,7 +20,7 @@ Signing certificate SHA-256: `e7539e1601383ec29f548ddcdeafeb44287cd9571a7c6502fb
 
 ## What's New in v1.0.0
 
-- **Local GPS Spoofing & Jamming Protection:** 12 real-time GNSS integrity checks (`I1-I12`, including `RaimFdeSolver` and tunnel detection), 3-model `IMM-EKF` filter fused with 50 Hz IMU, encrypted BlackBox incident log, and offline HMM road matching for any Android navigator.
+- **Local GPS Spoofing & Jamming Protection:** 12 real-time GNSS integrity checks (`I1-I12`, including `RaimFdeSolver` and tunnel detection), 3-model `IMM-EKF` filter fused with 50 Hz IMU, encrypted BlackBox incident log, and offline HMM road matching. Passing corrected positions to another navigator depends on that app and Android settings.
 - **Built-in Offline Navigator (BETA):** Mapsforge `0.25.0` rendering (Canvas 2D, no OpenGL ES required), BRouter `v1.7.11` routing (MIT), local GeoNames FTS4 place search (`310,197` populated places, CC BY 4.0), and a 49-region Europe catalog (`28.35 GB` total) with resumable HTTP Range downloads.
 - **Two Transparent Builds:**
   - `Direct` (`org.geoguard.direct`): manual update checks, voluntary USDT (TRC-20 / TON) support, and opt-out Firebase Analytics/Crashlytics (`AD_ID` removed; coordinates, SSID, BSSID, and MAC stripped by `TelemetryPrivacyFilter`).

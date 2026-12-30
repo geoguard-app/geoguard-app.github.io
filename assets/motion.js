@@ -1,4 +1,4 @@
-/* GeoGuard / scroll compositor.
+/* NavLock / scroll compositor.
  * No canvas, filter, WebGL, per-frame SVG rebuild, or recurring idle timer.
  * ES5-compatible. A scroll/pointer/resize event requests AT MOST ONE frame.
  * Reads are batched before style writes; only intersecting/art-ready sections move.

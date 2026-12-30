@@ -1,10 +1,11 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
+  "versionCode": 4,
+  "versionName": "1.1.0",
   "downloadUrl": "https://github.com/geoguard-app/geoguard-app.github.io/releases/latest/download/app-direct-release.apk",
-  "sha256": "a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5",
+  "apkUrl": "https://github.com/geoguard-app/geoguard-app.github.io/releases/latest/download/app-direct-release.apk",
+  "sha256": "dce1cd8b82501850b02577325ba837dc455cb4bd06b0373873b74509d3c08e4b",
   "minSupportedVersionCode": 1,
   "minSdk": 26,
-  "sizeBytes": 26702819,
-  "releaseNotes": "GeoGuard v1.0.0 (Direct): GPS spoofing and jamming protection plus built-in offline navigator (BETA: Mapsforge 0.25.0 Canvas 2D, BRouter v1.7.11, GeoNames 310,197 places). Fixes offline GeoNames asset loading, Navigator origin guard, independent mode restore, and resumable Europe pack downloader."
+  "sizeBytes": 27189266,
+  "releaseNotes": "NavLock 1.1.0 (Direct, vc=4): full rename to NavLock (icon and package ID kept for updates over 1.0.0), 6-step onboarding wizard with OEM guide and access disclosure, 1-tap regional offline map downloads, separated Navigator/Shield map status, plain-language labels, sound-alerts TTS fallback, and ECDSA P-256 signed policy.json access control (free testing phase, future subscription ready)."
 }
