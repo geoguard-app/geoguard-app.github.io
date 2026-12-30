@@ -19,9 +19,9 @@
 
 **NavLock for Android** warns you when raw GPS/GNSS readings jump suspiciously or degrade, with no root, ads, or accounts in the published `v1.1.0` release. Checking coordinates and sending a corrected position to another navigation app are separate settings (compatibility depends on the target app and Android settings). A built-in offline navigator is currently in testing (`BETA`) for trips without mobile internet.
 
-> **Release status:** The currently published downloadable file is **v1.1.0**, the renamed **NavLock 1.1.0 (`vc=4`)** release with signed ECDSA P-256 `policy.json` access control (free testing phase now; subscription required later for new trips).
+> **Release status:** Current download is **NavLock 1.1.0** (`vc=5`). Updates install cleanly over previous builds without losing settings or offline maps.
 >
-> **Note:** NavLock for Android (package IDs `org.geoguard` and `org.geoguard.direct`) is proprietary, closed-source software. This repository hosts only the official website, signed release binaries, SHA-256 checksums, release notes, and issue tracking (see [PROPRIETARY_NOTICE.md](PROPRIETARY_NOTICE.md)). It is not affiliated with third-party iOS apps sharing the name "NavLock" or "GeoGuard".
+> **Note:** NavLock for Android (package IDs `org.geoguard` and `org.geoguard.direct` kept for update compatibility) is proprietary, closed-source software. See [PROPRIETARY_NOTICE.md](PROPRIETARY_NOTICE.md).
 
 ## Key Features
 
@@ -43,9 +43,9 @@ e7539e1601383ec29f548ddcdeafeb44287cd9571a7c6502fbd08dbcc9017ea2
 
 | Build | Package ID | Size (bytes) | SHA-256 Checksum | VirusTotal |
 |---|---|---|---|---|
-| Direct APK | `org.geoguard.direct` | `27,189,266` | `dce1cd8b82501850b02577325ba837dc455cb4bd06b0373873b74509d3c08e4b` | [0 / 64 (v1.0.0 history)](https://www.virustotal.com/gui/file/a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5) |
-| Play APK (Google Play only, not on GitHub Releases) | `org.geoguard` | `26,296,341` | `9923fd7e33636e21467a082a48ec1c348795538aa565dc1b4dab2df9de4b58e1` | [0 / 61 (v1.0.0 history)](https://www.virustotal.com/gui/file/849cfb0c9a48bdb5018f59e29f718d52272ba99cf39353f06ee83210531a462d) |
-| Play AAB (store bundle) | `org.geoguard` | `30,449,971` | `f419701533796fb072aad6dd3a16d9f5e515f6e8b794c271acabd3405e991cb6` | Store upload only |
+| Direct APK | `org.geoguard.direct` | `27,187,534` | `6b7230c9f11ef2f2deb10ebc4b52eb230bab312fe63d75fad34dae2bc998f9fa` | [0 / 64 (v1.0.0 history)](https://www.virustotal.com/gui/file/a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5) |
+| Play APK (Google Play only, not on GitHub Releases) | `org.geoguard` | `26,294,597` | `2d522731813fb0979c781bc295d0a8b776c2bd8fbdb73ed0519f68991577b52e` | [0 / 61 (v1.0.0 history)](https://www.virustotal.com/gui/file/849cfb0c9a48bdb5018f59e29f718d52272ba99cf39353f06ee83210531a462d) |
+| Play AAB (store bundle) | `org.geoguard` | `30,447,853` | `adc39478b1d87d13c29e0fa270cec87511d158a355d8a9d4526af19651248db0` | Store upload only |
 
 Verify the downloaded binary before installing:
 
@@ -54,7 +54,7 @@ sha256sum app-direct-release.apk
 apksigner verify --print-certs app-direct-release.apk
 ```
 
-**VirusTotal status:** Previous v1.0.0 APKs were scanned on `2026-12-27` with zero detections (v1.1.0 vc=4 not yet uploaded to VirusTotal) (`0 / 64 (v1.0.0 history)` for Direct at `21:59 UTC`; `0 / 61 (v1.0.0 history)` for Play at `22:02 UTC`). The earlier pre-navigator December build (`GeoGuard-release.apk`, `4,252,292` bytes, SHA-256 `08915d44e76fbf1d5d01ba77f0638c8c2dabdc3a87c9b1571485e579ac55516a`) separately scored `0 / 68` on `2026-12-25` ([historical report](https://www.virustotal.com/gui/file/08915d44e76fbf1d5d01ba77f0638c8c2dabdc3a87c9b1571485e579ac55516a)).
+**VirusTotal status:** Previous v1.0.0 APKs were scanned on `2026-12-27` with zero detections (v1.1.0 vc=5 not yet uploaded to VirusTotal) (`0 / 64 (v1.0.0 history)` for Direct at `21:59 UTC`; `0 / 61 (v1.0.0 history)` for Play at `22:02 UTC`). The earlier pre-navigator December build (`GeoGuard-release.apk`, `4,252,292` bytes, SHA-256 `08915d44e76fbf1d5d01ba77f0638c8c2dabdc3a87c9b1571485e579ac55516a`) separately scored `0 / 68` on `2026-12-25` ([historical report](https://www.virustotal.com/gui/file/08915d44e76fbf1d5d01ba77f0638c8c2dabdc3a87c9b1571485e579ac55516a)).
 
 ## Direct vs Play Builds
 
@@ -93,11 +93,11 @@ Exact coordinates and trip tracks stay on your device. `ACCESS_BACKGROUND_LOCATI
 - **Field road check `T7`:** A live vehicle drive on the dual-flavor `v1.1.0` build is still pending.
 - **Full Europe pack storage:** All 49 regions combined (`28.35 GB` / `26.40 GiB`) exceed free `/data` space on older compact phones (for example, around `3.0 GB` remains on a Galaxy S5 after installing Ukraine + Moldova). Download only the regions you need.
 - **Tested hardware:** Dual-flavor `v1.1.0` builds were verified on a physical Galaxy S5 and Android 11/15 emulators. Huawei HMS and microG are currently untested.
-- **Renaming and future builds:** The downloadable `v1.1.0` file displays `NavLock` on device and remains free without ads or subscriptions. Upcoming `NavLock 1.1` builds with access control are in preparation and will introduce subscription terms separately.
+- **Updates:** `NavLock 1.1.0` installs in place over previous builds while preserving settings and downloaded maps.
 
 ## Voluntary Support
 
-The published `v1.1.0` build is free to use with no ads or subscriptions. Voluntary support (USDT only):
+NavLock is currently free to use with no ads. Optional voluntary support (USDT only):
 
 - **USDT (TRC-20):** `TAiRgmVs81F7UPBJWG4jnQVvfhW934K4We`
 - **USDT (TON):** `UQBSpcIbvM9U9k6c827cjP4OJl1rCzFMCyh-LLORP-5xT2bV`

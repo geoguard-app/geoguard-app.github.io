@@ -1,11 +1,11 @@
 {
-  "versionCode": 4,
+  "versionCode": 5,
   "versionName": "1.1.0",
   "downloadUrl": "https://github.com/geoguard-app/geoguard-app.github.io/releases/latest/download/app-direct-release.apk",
   "apkUrl": "https://github.com/geoguard-app/geoguard-app.github.io/releases/latest/download/app-direct-release.apk",
-  "sha256": "dce1cd8b82501850b02577325ba837dc455cb4bd06b0373873b74509d3c08e4b",
+  "sha256": "6b7230c9f11ef2f2deb10ebc4b52eb230bab312fe63d75fad34dae2bc998f9fa",
   "minSupportedVersionCode": 1,
   "minSdk": 26,
-  "sizeBytes": 27189266,
-  "releaseNotes": "NavLock 1.1.0 (Direct, vc=4): full rename to NavLock (icon and package ID kept for updates over 1.0.0), 6-step onboarding wizard with OEM guide and access disclosure, 1-tap regional offline map downloads, separated Navigator/Shield map status, plain-language labels, sound-alerts TTS fallback, and ECDSA P-256 signed policy.json access control (free testing phase, future subscription ready)."
+  "sizeBytes": 27187534,
+  "releaseNotes": "NavLock 1.1.0 (Direct, vc=5): clean UI without unsolicited banners, 6-step setup wizard with OEM guide, 1-tap regional offline map downloads, separated Navigator/Shield map status, sound-alerts TTS fallback, and silent background policy.json update control."
 }
