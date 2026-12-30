@@ -1,11 +1,11 @@
 {
-  "versionCode": 5,
-  "versionName": "1.1.0",
+  "versionCode": 6,
+  "versionName": "1.1.1",
   "downloadUrl": "https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk",
   "apkUrl": "https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk",
-  "sha256": "6b7230c9f11ef2f2deb10ebc4b52eb230bab312fe63d75fad34dae2bc998f9fa",
+  "sha256": "c0586e066568e86b4ec956ff53e3378c80088cbd19f506f58ea8821f7b5e6d63",
   "minSupportedVersionCode": 1,
   "minSdk": 26,
-  "sizeBytes": 27187534,
-  "releaseNotes": "NavLock 1.1.0 (Direct, vc=5): clean UI without unsolicited banners, 6-step setup wizard with OEM guide, 1-tap regional offline map downloads, separated Navigator/Shield map status, sound-alerts TTS fallback, and silent background policy.json update control."
+  "sizeBytes": 27188794,
+  "releaseNotes": "NavLock 1.1.1 (Direct, vc=6): anchored 30-day offline lease check (fixes self-extension on cold restart), clean offline dialog without payment/store buttons, honest offline-verification notice on map download cards, and updated navlock-app links."
 }
