@@ -1,12 +1,12 @@
 # GeoGuard v1.0.0 (Historical Release Notes)
 
-> **Renaming note:** This project is now named **NavLock**. These notes describe the historical `v1.0.0` release, which was built before the rename and displayed `GeoGuard` on device. The current published release is `NavLock 1.1.1` (`versionCode 6`).
+> **Renaming note:** This project is now named **NavLock**. These notes describe the historical `v1.0.0` release, which was built before the rename and displayed `GeoGuard` on device. The current published release is `NavLock 1.1.2` (`versionCode 7`).
 
 First public release of **GeoGuard for Android** (`org.geoguard.direct` and `org.geoguard`) for Android 8.0 through 16 (`minSdk 26`, `targetSdk 36`, `compileSdk 36`, commit `9c07980`).
 
 GeoGuard checks raw GPS/GNSS readings for spoofing and jamming without root or ads, can pass a filtered position to another navigation app via Android's standard mock location API (compatibility depends on the target app and Android settings), and includes a built-in offline navigator in testing (BETA) for older Android hardware.
 
-Website: [https://navlock-app.github.io/](https://navlock-app.github.io/) | Telegram: [https://t.me/geoguard_app](https://t.me/geoguard_app)
+Website: [https://navlock-app.github.io/](https://navlock-app.github.io/) | Telegram: [https://t.me/navlock_app](https://t.me/navlock_app)
 
 > **Proprietary software:** Source code is closed and kept private. GitHub Releases publishes only the signed **Direct** APK binary (`app-direct-release.apk`) and checksums for users who prefer downloading outside Telegram. The Play edition is reserved for Google Play.
 

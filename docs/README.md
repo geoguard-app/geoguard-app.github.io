@@ -7,19 +7,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/navlock-app/navlock-app.github.io/releases/latest"><strong>Download v1.1.1</strong></a> |
+  <a href="https://github.com/navlock-app/navlock-app.github.io/releases/latest"><strong>Download v1.1.2</strong></a> |
   <a href="https://navlock-app.github.io/">Website</a> |
-  <a href="https://t.me/geoguard_app">Telegram</a> |
-  <a href="#download-and-verify-v111">Checksums</a> |
+  <a href="https://t.me/navlock_app">Telegram</a> |
+  <a href="#download-and-verify-v112">Checksums</a> |
   <a href="#direct-vs-play-builds">Direct vs Play</a> |
   <a href="README.ru.md">Русская версия</a>
 </p>
 
 # NavLock for Android (Public Releases)
 
-**NavLock for Android** warns you when raw GPS/GNSS readings jump suspiciously or degrade, with no root, ads, or accounts in the published `v1.1.1` release. Checking coordinates and sending a corrected position to another navigation app are separate settings (compatibility depends on the target app and Android settings). A built-in offline navigator is currently in testing (`BETA`) for trips without mobile internet.
+**NavLock for Android** warns you when raw GPS/GNSS readings jump suspiciously or degrade, with no root, ads, or accounts in the published `v1.1.2` release. Checking coordinates and sending a corrected position to another navigation app are separate settings (compatibility depends on the target app and Android settings). A built-in offline navigator is currently in testing (`BETA`) for trips without mobile internet.
 
-> **Release status:** Current download is **NavLock 1.1.1** (`vc=6`). Updates install cleanly over previous builds without losing settings or offline maps. Occasional internet is needed for first launch and periodic app verification (30-day offline lease after each check).
+> **Release status:** Current download is **NavLock 1.1.2** (`vc=7`). Updates install cleanly over previous builds without losing settings or offline maps. Occasional internet is needed for first launch and periodic app verification (30-day offline lease after each check).
 >
 > **Note:** NavLock for Android (package IDs `org.geoguard` and `org.geoguard.direct` kept for update compatibility) is proprietary, closed-source software. See [PROPRIETARY_NOTICE.md](PROPRIETARY_NOTICE.md).
 
@@ -30,11 +30,11 @@
 - **Local signal checks, no cloud dependency:** 12 GNSS integrity checks, 50 Hz motion-sensor fusion, and offline road matching run directly on the device.
 - **No root, no background location, no microphone:** 12 embedded `.opus` voice alerts report spoofing, jamming, and signal recovery without microphone access or cloud TTS.
 
-## Download and Verify (v1.1.1)
+## Download and Verify (v1.1.2)
 
-Download the signed Direct APK (currently `v1.1.1`, displays NavLock on device) from [GitHub Releases (v1.1.1)](https://github.com/navlock-app/navlock-app.github.io/releases/latest) or directly via [app-direct-release.apk](https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk). Announcements are also posted on [Telegram (@geoguard_app)](https://t.me/geoguard_app). Only the **Direct** edition is published on GitHub Releases; the Play edition is reserved for Google Play.
+Download the signed Direct APK (currently `v1.1.2`, displays NavLock on device) from [GitHub Releases (v1.1.2)](https://github.com/navlock-app/navlock-app.github.io/releases/latest) or directly via [app-direct-release.apk](https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk). Announcements are also posted on [Telegram (@navlock_app)](https://t.me/navlock_app). Only the **Direct** edition is published on GitHub Releases; the Play edition is reserved for Google Play.
 
-Android 8.0 through 16 (`minSdk 26`, `targetSdk 36`, `versionCode 6`, built `2026-12-30`).
+Android 8.0 through 16 (`minSdk 26`, `targetSdk 36`, `versionCode 7`, built `2026-12-30`).
 
 **Signing certificate SHA-256:**
 ```text
@@ -43,9 +43,9 @@ e7539e1601383ec29f548ddcdeafeb44287cd9571a7c6502fbd08dbcc9017ea2
 
 | Build | Package ID | Size (bytes) | SHA-256 Checksum | VirusTotal |
 |---|---|---|---|---|
-| Direct APK | `org.geoguard.direct` | `27,188,794` | `c0586e066568e86b4ec956ff53e3378c80088cbd19f506f58ea8821f7b5e6d63` | [0 / 64 (v1.0.0 history)](https://www.virustotal.com/gui/file/a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5) |
-| Play APK (Google Play only, not on GitHub Releases) | `org.geoguard` | `26,295,865` | `bc9d9b28333e8c591ef89ee022613d7f1a8bc81d523234bf357d680b237b3719` | [0 / 61 (v1.0.0 history)](https://www.virustotal.com/gui/file/849cfb0c9a48bdb5018f59e29f718d52272ba99cf39353f06ee83210531a462d) |
-| Play AAB (store bundle) | `org.geoguard` | `30,450,809` | `51bee62f111f7b130892640d93d46e5182c83b96b25fc8088523292c24f94457` | Store upload only |
+| Direct APK | `org.geoguard.direct` | `27,188,822` | `29ed1dd095396c7d6bde26d1b3f86d0e50a0e95f07d9d0ae79c5dc0009ad52f0` | [0 / 64 (v1.0.0 history)](https://www.virustotal.com/gui/file/a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5) |
+| Play APK (Google Play only, not on GitHub Releases) | `org.geoguard` | `26,295,893` | `a8d096398abb7bf093e4d71d729a2d0ac6529a2c510ed988addd411288812952` | [0 / 61 (v1.0.0 history)](https://www.virustotal.com/gui/file/849cfb0c9a48bdb5018f59e29f718d52272ba99cf39353f06ee83210531a462d) |
+| Play AAB (store bundle) | `org.geoguard` | `30,453,908` | `36356131323043f5a95388eac6a5a288a596fe6ab03d5815ff617dea4f1bf587` | Store upload only |
 
 Verify the downloaded binary before installing:
 
@@ -54,7 +54,7 @@ sha256sum app-direct-release.apk
 apksigner verify --print-certs app-direct-release.apk
 ```
 
-**VirusTotal status:** Previous v1.0.0 APKs were scanned on `2026-12-27` with zero detections (v1.1.1 vc=6 not yet uploaded to VirusTotal) (`0 / 64 (v1.0.0 history)` for Direct at `21:59 UTC`; `0 / 61 (v1.0.0 history)` for Play at `22:02 UTC`). The earlier pre-navigator December build (`GeoGuard-release.apk`, `4,252,292` bytes, SHA-256 `08915d44e76fbf1d5d01ba77f0638c8c2dabdc3a87c9b1571485e579ac55516a`) separately scored `0 / 68` on `2026-12-25` ([historical report](https://www.virustotal.com/gui/file/08915d44e76fbf1d5d01ba77f0638c8c2dabdc3a87c9b1571485e579ac55516a)).
+**VirusTotal status:** Previous v1.0.0 APKs were scanned on `2026-12-27` with zero detections (v1.1.2 vc=7 not yet uploaded to VirusTotal) (`0 / 64 (v1.0.0 history)` for Direct at `21:59 UTC`; `0 / 61 (v1.0.0 history)` for Play at `22:02 UTC`). The earlier pre-navigator December build (`GeoGuard-release.apk`, `4,252,292` bytes, SHA-256 `08915d44e76fbf1d5d01ba77f0638c8c2dabdc3a87c9b1571485e579ac55516a`) separately scored `0 / 68` on `2026-12-25` ([historical report](https://www.virustotal.com/gui/file/08915d44e76fbf1d5d01ba77f0638c8c2dabdc3a87c9b1571485e579ac55516a)).
 
 ## Direct vs Play Builds
 
@@ -62,7 +62,7 @@ apksigner verify --print-certs app-direct-release.apk
 |---|---|---|
 | GPS spoofing & jamming checks | Included | Included |
 | Built-in offline navigator (in testing / BETA) | Included | Included |
-| Ads & user accounts (v1.1.1) | None | None |
+| Ads & user accounts (v1.1.2) | None | None |
 | Telemetry (Firebase / Crashlytics) | Opt-out (`telemetryEnabled = true` by default; `AD_ID` removed; coordinates, SSID, BSSID, and MAC stripped by `TelemetryPrivacyFilter`) | None |
 | Voluntary support | USDT (TRC-20 / TON) | None |
 | Manual update check | Included | Managed by store |
@@ -90,10 +90,10 @@ Exact coordinates and trip tracks stay on your device. `ACCESS_BACKGROUND_LOCATI
 
 - **Mock location restrictions:** Some third-party apps (such as taxi, delivery, or banking apps) restrict or flag Android's standard mock location setting. NavLock uses the official Android mock location API and does not bypass their rules; you can toggle it off manually in seconds whenever needed.
 - **Offline navigator in testing (BETA):** Does not include live traffic, speed cameras/incidents, full background turn-by-turn TTS, or online geometry snapping.
-- **Field road check `T7`:** A live vehicle drive on the dual-flavor `v1.1.1` build is still pending.
+- **Field road check `T7`:** A live vehicle drive on the dual-flavor `v1.1.2` build is still pending.
 - **Full Europe pack storage:** All 49 regions combined (`28.35 GB` / `26.40 GiB`) exceed free `/data` space on older compact phones (for example, around `3.0 GB` remains on a Galaxy S5 after installing Ukraine + Moldova). Download only the regions you need.
-- **Tested hardware:** Dual-flavor `v1.1.1` builds were verified on a physical Galaxy S5 and Android 11/15 emulators. Huawei HMS and microG are currently untested.
-- **Updates:** `NavLock 1.1.1` installs in place over previous builds while preserving settings and downloaded maps.
+- **Tested hardware:** Dual-flavor `v1.1.2` builds were verified on a physical Galaxy S5 and Android 11/15 emulators. Huawei HMS and microG are currently untested.
+- **Updates:** `NavLock 1.1.2` installs in place over previous builds while preserving settings and downloaded maps.
 
 ## Voluntary Support
 
@@ -105,7 +105,7 @@ NavLock is currently free to use with no ads. Optional voluntary support (USDT o
 ## Documentation & Support
 
 - Website: [https://navlock-app.github.io/](https://navlock-app.github.io/)
-- Telegram channel: [https://t.me/geoguard_app](https://t.me/geoguard_app)
+- Telegram channel: [https://t.me/navlock_app](https://t.me/navlock_app)
 - Russian documentation: [README.ru.md](README.ru.md)
 - Historical v1.0.0 changelog: [RELEASE_NOTES_v1.0.0.md](RELEASE_NOTES_v1.0.0.md)
 - Distribution terms: [PROPRIETARY_NOTICE.md](PROPRIETARY_NOTICE.md)

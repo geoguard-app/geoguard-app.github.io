@@ -1,11 +1,11 @@
 {
-  "versionCode": 6,
-  "versionName": "1.1.1",
+  "versionCode": 7,
+  "versionName": "1.1.2",
   "downloadUrl": "https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk",
   "apkUrl": "https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk",
-  "sha256": "c0586e066568e86b4ec956ff53e3378c80088cbd19f506f58ea8821f7b5e6d63",
+  "sha256": "29ed1dd095396c7d6bde26d1b3f86d0e50a0e95f07d9d0ae79c5dc0009ad52f0",
   "minSupportedVersionCode": 1,
   "minSdk": 26,
-  "sizeBytes": 27188794,
-  "releaseNotes": "NavLock 1.1.1 (Direct, vc=6): anchored 30-day offline lease check (fixes self-extension on cold restart), clean offline dialog without payment/store buttons, honest offline-verification notice on map download cards, and updated navlock-app links."
+  "sizeBytes": 27188822,
+  "releaseNotes": "NavLock 1.1.2 (Direct, vc=7): removed dead geoguard-app URLs (fixes in-app update manifest and OSM User-Agent), added independent CDN policy fallbacks (jsDelivr + raw.githubusercontent), throttled online geocoders (24h cache, 429/503 cooldown, no auto-cascade to public Nominatim), and fixed clipped region picker dialog."
 }
