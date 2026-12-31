@@ -1,11 +1,11 @@
 {
-  "versionCode": 7,
-  "versionName": "1.1.2",
+  "versionCode": 8,
+  "versionName": "1.1.3",
   "downloadUrl": "https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk",
   "apkUrl": "https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk",
-  "sha256": "29ed1dd095396c7d6bde26d1b3f86d0e50a0e95f07d9d0ae79c5dc0009ad52f0",
+  "sha256": "21000160b1a1fec56ec1af34b50547647cf918689b3e1eac61392d4b3c994ee7",
   "minSupportedVersionCode": 1,
   "minSdk": 26,
   "sizeBytes": 27188822,
-  "releaseNotes": "NavLock 1.1.2 (Direct, vc=7): removed dead geoguard-app URLs (fixes in-app update manifest and OSM User-Agent), added independent CDN policy fallbacks (jsDelivr + raw.githubusercontent), throttled online geocoders (24h cache, 429/503 cooldown, no auto-cascade to public Nominatim), and fixed clipped region picker dialog."
+  "releaseNotes": "NavLock 1.1.3 (Direct, vc=8): removed dead geoguard-app URLs (fixes in-app update manifest and OSM User-Agent), added independent CDN policy fallbacks (jsDelivr + raw.githubusercontent), throttled online geocoders (24h cache, 429/503 cooldown, no auto-cascade to public Nominatim), fixed clipped region picker dialog, and fixed explicit manual region choice being overridden by active GPS fix."
 }

@@ -1,6 +1,6 @@
 # GeoGuard v1.0.0 (Historical Release Notes)
 
-> **Renaming note:** This project is now named **NavLock**. These notes describe the historical `v1.0.0` release, which was built before the rename and displayed `GeoGuard` on device. The current published release is `NavLock 1.1.2` (`versionCode 7`).
+> **Renaming note:** This project is now named **NavLock**. These notes describe the historical `v1.0.0` release, which was built before the rename and displayed `GeoGuard` on device. The current published release is `NavLock 1.1.3` (`versionCode 7`).
 
 First public release of **GeoGuard for Android** (`org.geoguard.direct` and `org.geoguard`) for Android 8.0 through 16 (`minSdk 26`, `targetSdk 36`, `compileSdk 36`, commit `9c07980`).
 
