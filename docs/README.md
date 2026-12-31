@@ -34,7 +34,7 @@
 
 Download the signed Direct APK (currently `v1.1.3`, displays NavLock on device) from [GitHub Releases (v1.1.3)](https://github.com/navlock-app/navlock-app.github.io/releases/latest) or directly via [app-direct-release.apk](https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk). Announcements are also posted on [Telegram (@navlock_app)](https://t.me/navlock_app). Only the **Direct** edition is published on GitHub Releases; the Play edition is reserved for Google Play.
 
-Android 8.0 through 16 (`minSdk 26`, `targetSdk 36`, `versionCode 7`, built `2026-12-30`).
+Android 8.0 through 16 (`minSdk 26`, `targetSdk 36`, `versionCode 8`, built `2026-12-30`).
 
 **Signing certificate SHA-256:**
 ```text
@@ -43,8 +43,8 @@ e7539e1601383ec29f548ddcdeafeb44287cd9571a7c6502fbd08dbcc9017ea2
 
 | Build | Package ID | Size (bytes) | SHA-256 Checksum | VirusTotal |
 |---|---|---|---|---|
-| Direct APK | `org.geoguard.direct` | `27,188,822` | `21000160b1a1fec56ec1af34b50547647cf918689b3e1eac61392d4b3c994ee7` | [0 / 64 (v1.0.0 history)](https://www.virustotal.com/gui/file/a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5) |
-| Play APK (Google Play only, not on GitHub Releases) | `org.geoguard` | `26,295,893` | `2e0e30fc6393410cc2235be16f33b37b5d878c60e81842b0968b8970f79a9829` | [0 / 61 (v1.0.0 history)](https://www.virustotal.com/gui/file/849cfb0c9a48bdb5018f59e29f718d52272ba99cf39353f06ee83210531a462d) |
+| Direct APK | `org.geoguard.direct` | `27,188,822` | `21000160b1a1fec56ec1af34b50547647cf918689b3e1eac61392d4b3c994ee7` | [0 / 64 (2026-12-31)](https://www.virustotal.com/gui/file/21000160b1a1fec56ec1af34b50547647cf918689b3e1eac61392d4b3c994ee7) |
+| Play APK (Google Play only, not on GitHub Releases) | `org.geoguard` | `26,295,889` | `2e0e30fc6393410cc2235be16f33b37b5d878c60e81842b0968b8970f79a9829` | [0 / 61 (v1.0.0 history)](https://www.virustotal.com/gui/file/849cfb0c9a48bdb5018f59e29f718d52272ba99cf39353f06ee83210531a462d) |
 | Play AAB (store bundle) | `org.geoguard` | `30,454,011` | `d750d0880e06cde32d77f608ea7f02beb0e14effc423e436c23b8d78e6a524a2` | Store upload only |
 
 Verify the downloaded binary before installing:
@@ -54,7 +54,7 @@ sha256sum app-direct-release.apk
 apksigner verify --print-certs app-direct-release.apk
 ```
 
-**VirusTotal status:** Previous v1.0.0 APKs were scanned on `2026-12-27` with zero detections (v1.1.3 vc=8 not yet uploaded to VirusTotal) (`0 / 64 (v1.0.0 history)` for Direct at `21:59 UTC`; `0 / 61 (v1.0.0 history)` for Play at `22:02 UTC`). The earlier pre-navigator December build (`GeoGuard-release.apk`, `4,252,292` bytes, SHA-256 `08915d44e76fbf1d5d01ba77f0638c8c2dabdc3a87c9b1571485e579ac55516a`) separately scored `0 / 68` on `2026-12-25` ([historical report](https://www.virustotal.com/gui/file/08915d44e76fbf1d5d01ba77f0638c8c2dabdc3a87c9b1571485e579ac55516a)).
+**VirusTotal status:** Published Direct APK `v1.1.3 (vc=8)` was scanned on `2026-12-31` with `0 / 64` detections ([report](https://www.virustotal.com/gui/file/21000160b1a1fec56ec1af34b50547647cf918689b3e1eac61392d4b3c994ee7)). Play APK was not uploaded separately. Previous v1.0.0 APKs were scanned on `2026-12-27` (`0 / 64 (v1.0.0 history)` for Direct at `21:59 UTC`; `0 / 61 (v1.0.0 history)` for Play at `22:02 UTC`). The earlier pre-navigator December build (`GeoGuard-release.apk`, `4,252,292` bytes, SHA-256 `08915d44e76fbf1d5d01ba77f0638c8c2dabdc3a87c9b1571485e579ac55516a`) separately scored `0 / 68` on `2026-12-25` ([historical report](https://www.virustotal.com/gui/file/08915d44e76fbf1d5d01ba77f0638c8c2dabdc3a87c9b1571485e579ac55516a)).
 
 ## Direct vs Play Builds
 

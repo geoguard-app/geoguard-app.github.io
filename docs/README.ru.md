@@ -34,7 +34,7 @@
 
 Скачайте подписанный Direct APK (сейчас это выпуск `v1.1.3`, отображает имя NavLock на устройстве) из [GitHub Releases (v1.1.3)](https://github.com/navlock-app/navlock-app.github.io/releases/latest) или напрямую: [app-direct-release.apk](https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk). Анонсы и обновления публикуются в [Telegram (@navlock_app)](https://t.me/navlock_app). На GitHub публикуется только сборка **Direct**; сборка Play предназначена для Google Play.
 
-Поддерживаются смартфоны на Android от 8.0 до 16 (`minSdk 26`, `targetSdk 36`, `versionCode 7`, собран `2026-12-30`).
+Поддерживаются смартфоны на Android от 8.0 до 16 (`minSdk 26`, `targetSdk 36`, `versionCode 8`, собран `2026-12-30`).
 
 **SHA-256 сертификата подписи:**
 ```text
@@ -43,8 +43,8 @@ e7539e1601383ec29f548ddcdeafeb44287cd9571a7c6502fbd08dbcc9017ea2
 
 | Сборка | Пакет | Размер (байт) | Контрольная сумма SHA-256 | VirusTotal |
 |---|---|---|---|---|
-| Direct APK | `org.geoguard.direct` | `27 188 822` | `21000160b1a1fec56ec1af34b50547647cf918689b3e1eac61392d4b3c994ee7` | [0 / 64 (v1.0.0 history)](https://www.virustotal.com/gui/file/a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5) |
-| Play APK (только Google Play, на GitHub не публикуется) | `org.geoguard` | `26 295 893` | `2e0e30fc6393410cc2235be16f33b37b5d878c60e81842b0968b8970f79a9829` | [0 / 61 (v1.0.0 history)](https://www.virustotal.com/gui/file/849cfb0c9a48bdb5018f59e29f718d52272ba99cf39353f06ee83210531a462d) |
+| Direct APK | `org.geoguard.direct` | `27 188 822` | `21000160b1a1fec56ec1af34b50547647cf918689b3e1eac61392d4b3c994ee7` | [0 / 64 (2026-12-31)](https://www.virustotal.com/gui/file/21000160b1a1fec56ec1af34b50547647cf918689b3e1eac61392d4b3c994ee7) |
+| Play APK (только Google Play, на GitHub не публикуется) | `org.geoguard` | `26 295 889` | `2e0e30fc6393410cc2235be16f33b37b5d878c60e81842b0968b8970f79a9829` | [0 / 61 (v1.0.0 history)](https://www.virustotal.com/gui/file/849cfb0c9a48bdb5018f59e29f718d52272ba99cf39353f06ee83210531a462d) |
 | Play AAB (пакет магазина) | `org.geoguard` | `30 454 011` | `d750d0880e06cde32d77f608ea7f02beb0e14effc423e436c23b8d78e6a524a2` | Только для публикации в магазине |
 
 Проверить файл перед установкой:
@@ -54,7 +54,7 @@ sha256sum app-direct-release.apk
 apksigner verify --print-certs app-direct-release.apk
 ```
 
-**Статус VirusTotal:** Прошлые APK выпуска v1.0.0 проверялись `2026-12-27` без срабатываний (новый v1.1.3 vc=8 на VirusTotal ещё не загружался) (`0 / 64 (v1.0.0 history)` для Direct в `21:59 UTC`; `0 / 61 (v1.0.0 history)` для Play в `22:02 UTC`). Ранняя декабрьская сборка без навигатора (`GeoGuard-release.apk`, `4 252 292` байта, SHA-256 `08915d44e76fbf1d5d01ba77f0638c8c2dabdc3a87c9b1571485e579ac55516a`) отдельно получила `0 / 68` `2026-12-25` ([архивный отчёт](https://www.virustotal.com/gui/file/08915d44e76fbf1d5d01ba77f0638c8c2dabdc3a87c9b1571485e579ac55516a)).
+**Статус VirusTotal:** Прошлые APK выпуска v1.0.0 проверялись `2026-12-27` без срабатываний (новый Direct APK v1.1.3 (vc=8) проверен на VirusTotal 2026-12-31: 0 / 64 ([отчёт](https://www.virustotal.com/gui/file/21000160b1a1fec56ec1af34b50547647cf918689b3e1eac61392d4b3c994ee7))) (`0 / 64 (v1.0.0 history)` для Direct в `21:59 UTC`; `0 / 61 (v1.0.0 history)` для Play в `22:02 UTC`). Ранняя декабрьская сборка без навигатора (`GeoGuard-release.apk`, `4 252 292` байта, SHA-256 `08915d44e76fbf1d5d01ba77f0638c8c2dabdc3a87c9b1571485e579ac55516a`) отдельно получила `0 / 68` `2026-12-25` ([архивный отчёт](https://www.virustotal.com/gui/file/08915d44e76fbf1d5d01ba77f0638c8c2dabdc3a87c9b1571485e579ac55516a)).
 
 ## Разница между Direct и Play
 
