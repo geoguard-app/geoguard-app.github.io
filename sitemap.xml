@@ -1,7 +1,8 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://navlock-app.github.io/</loc>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/" />
@@ -9,6 +10,7 @@
   </url>
   <url>
     <loc>https://navlock-app.github.io/ru/</loc>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/" />
@@ -16,34 +18,63 @@
   </url>
   <url>
     <loc>https://navlock-app.github.io/uk/</loc>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://navlock-app.github.io/" />
   </url>
   <url>
-    <loc>https://navlock-app.github.io/lite/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/lite/" />
-    <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/lite/" />
-    <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/lite/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://navlock-app.github.io/lite/" />
+    <loc>https://navlock-app.github.io/why-wrong-city/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/why-wrong-city/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/why-wrong-city/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/why-wrong-city/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://navlock-app.github.io/why-wrong-city/" />
   </url>
   <url>
-    <loc>https://navlock-app.github.io/ru/lite/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/lite/" />
-    <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/lite/" />
-    <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/lite/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://navlock-app.github.io/lite/" />
+    <loc>https://navlock-app.github.io/ru/why-wrong-city/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/why-wrong-city/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/why-wrong-city/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/why-wrong-city/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://navlock-app.github.io/why-wrong-city/" />
   </url>
   <url>
-    <loc>https://navlock-app.github.io/uk/lite/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/lite/" />
-    <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/lite/" />
-    <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/lite/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://navlock-app.github.io/lite/" />
+    <loc>https://navlock-app.github.io/uk/why-wrong-city/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/why-wrong-city/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/why-wrong-city/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/why-wrong-city/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://navlock-app.github.io/why-wrong-city/" />
+  </url>
+  <url>
+    <loc>https://navlock-app.github.io/check-with-navigator/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/check-with-navigator/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/check-with-navigator/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/check-with-navigator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://navlock-app.github.io/check-with-navigator/" />
+  </url>
+  <url>
+    <loc>https://navlock-app.github.io/ru/check-with-navigator/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/check-with-navigator/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/check-with-navigator/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/check-with-navigator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://navlock-app.github.io/check-with-navigator/" />
+  </url>
+  <url>
+    <loc>https://navlock-app.github.io/uk/check-with-navigator/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/check-with-navigator/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/check-with-navigator/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/check-with-navigator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://navlock-app.github.io/check-with-navigator/" />
   </url>
   <url>
     <loc>https://navlock-app.github.io/security/</loc>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/security/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/security/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/security/" />
@@ -51,6 +82,7 @@
   </url>
   <url>
     <loc>https://navlock-app.github.io/ru/security/</loc>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/security/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/security/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/security/" />
@@ -58,6 +90,7 @@
   </url>
   <url>
     <loc>https://navlock-app.github.io/uk/security/</loc>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/security/" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/security/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/security/" />
@@ -65,6 +98,7 @@
   </url>
   <url>
     <loc>https://navlock-app.github.io/privacy.html</loc>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/privacy.html" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/privacy/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/privacy/" />
@@ -72,6 +106,7 @@
   </url>
   <url>
     <loc>https://navlock-app.github.io/ru/privacy/</loc>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/privacy.html" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/privacy/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/privacy/" />
@@ -79,6 +114,7 @@
   </url>
   <url>
     <loc>https://navlock-app.github.io/uk/privacy/</loc>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://navlock-app.github.io/privacy.html" />
     <xhtml:link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/privacy/" />
     <xhtml:link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/privacy/" />

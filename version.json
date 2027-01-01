@@ -7,5 +7,5 @@
   "minSupportedVersionCode": 1,
   "minSdk": 26,
   "sizeBytes": 27188822,
-  "releaseNotes": "NavLock 1.1.3 (Direct, vc=8): removed dead geoguard-app URLs (fixes in-app update manifest and OSM User-Agent), added independent CDN policy fallbacks (jsDelivr + raw.githubusercontent), throttled online geocoders (24h cache, 429/503 cooldown, no auto-cascade to public Nominatim), fixed clipped region picker dialog, and fixed explicit manual region choice being overridden by active GPS fix."
+  "releaseNotes": "NavLock 1.1.3 (Direct, vc=8): updated release download and manifest endpoints (fixes in-app update manifest and OSM User-Agent), added independent CDN policy fallbacks (jsDelivr + raw.githubusercontent), throttled online geocoders (24h cache, 429/503 cooldown, no auto-cascade to public Nominatim), fixed clipped region picker dialog, and fixed explicit manual region choice being overridden by active GPS fix."
 }

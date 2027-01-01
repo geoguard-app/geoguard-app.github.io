@@ -1,6 +1,7 @@
-# GeoGuard v1.0.0 (Historical Release Notes)
+# Archive: v1.0.0 Release Notes (Historical, Superseded)
 
-> **Renaming note:** This project is now named **NavLock**. These notes describe the historical `v1.0.0` release, which was built before the rename and displayed `GeoGuard` on device. The current published release is `NavLock 1.1.3` (`versionCode 8`).
+> **Archive status:** This document describes the superseded historical **`v1.0.0`** build (`commit 9c07980`, released before the rename to **NavLock**). Do not download or redistribute `v1.0.0`.
+> **Current published release:** [NavLock 1.1.3 (versionCode 8)](https://github.com/navlock-app/navlock-app.github.io/releases/latest) · [Official website](https://navlock-app.github.io/)
 
 First public release of **GeoGuard for Android** (`org.geoguard.direct` and `org.geoguard`) for Android 8.0 through 16 (`minSdk 26`, `targetSdk 36`, `compileSdk 36`, commit `9c07980`).
 
@@ -16,7 +17,7 @@ Signing certificate SHA-256: `e7539e1601383ec29f548ddcdeafeb44287cd9571a7c6502fb
 
 | Build | Package | Size (bytes) | SHA-256 | VirusTotal (`2026-12-27`) |
 |---|---|---|---|---|
-| Direct APK (published here) | `org.geoguard.direct` | `26,702,819` | `a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5` | [0 / 64 (21:59 UTC)](https://www.virustotal.com/gui/file/a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5) |
+| Direct APK (historical `v1.0.0`) | `org.geoguard.direct` | `26,702,819` | `a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5` | [0 / 64 (21:59 UTC)](https://www.virustotal.com/gui/file/a1a98790b4274f2240ef416bcc3964595068a3c07d413665f731c2deb598aac5) |
 
 ## What's New in v1.0.0
 

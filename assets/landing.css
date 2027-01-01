@@ -82,7 +82,7 @@ html,body{overflow-x:clip}
 /* NavLock hero layout: calm readable headline, two scenarios, expandable verify details */
 .s1{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:calc(clamp(68px,8.1vw,116px) + 18px) var(--pad) 86px}
 .s1 .hero-copy{position:relative;top:auto;left:auto;right:auto;width:min(100%,860px);margin:0 auto;text-align:center;pointer-events:auto}
-.s1 .hero-copy h1{margin:0 auto;max-width:19ch;font-size:clamp(30px,4.1vw,60px);line-height:1.08;font-weight:700;letter-spacing:-.035em;text-wrap:balance}
+.s1 .hero-copy h1{margin:0 auto;max-width:24ch;font-size:clamp(28px,3.6vw,52px);line-height:1.1;font-weight:700;letter-spacing:-.035em;text-wrap:balance}
 .s1 .hero-copy .hero-lead{margin:16px auto 24px;max-width:56ch;font-style:normal;font-weight:400;font-size:clamp(16px,1.38vw,21px);line-height:1.48;letter-spacing:-.01em;color:var(--s)}
 .hero-cta-row{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px}
 .s1 .hero-btn{padding:.82em 1.6em;font-size:clamp(15px,1.15vw,18px);min-height:46px}
@@ -115,7 +115,27 @@ html,body{overflow-x:clip}
  .hero-scenario{padding:12px 14px}
  .s1 .hero-foot{max-width:74%;font-size:11.5px;line-height:1.38}
 }
+/* NavLock 14C polish: hide QR on touch/mobile, tidy fund-strip backdrop, guide links, and honest proof strip */
+@media(max-width:800px),(hover:none),(pointer:coarse){.qr-preview,.qr-full{display:none!important}}
+.fund-strip{width:fit-content;max-width:min(100%,1120px);padding:12px 14px}
+@media(max-width:800px){.fund-strip{width:100%;max-width:100%;padding:14px}}
+.hero-trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:min(100%,860px);margin:14px auto 0;text-align:left}
+.hero-trio div{background:rgba(13,16,21,.76);border:1px solid var(--border);border-radius:12px;padding:10px 12px}
+.hero-trio strong{display:block;font-size:13px;color:var(--w);margin-bottom:3px;font-weight:600}
+.s1 .hero-copy .hero-trio p{margin:0;max-width:none;font-style:normal;font-size:12.5px;line-height:1.4;letter-spacing:0;color:var(--s)}
+.proof-note{display:flex;align-items:center;gap:14px;margin-top:16px;padding:10px 12px;max-width:460px;background:rgba(13,16,21,.84);border:1px solid var(--border);border-radius:14px;pointer-events:auto}
+.proof-note img{width:64px;height:auto;border-radius:8px;border:1px solid var(--border);flex:none;display:block}
+.proof-note span{font-size:12.5px;line-height:1.38;color:var(--s)}
+.proof-note strong{color:var(--w);display:block;margin-bottom:2px;font-weight:600}
+.guide-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin:14px auto 0;font-size:13.5px;color:var(--s)}
+.guide-links a{text-decoration:underline;text-underline-offset:4px}
+.guide-links a:hover{color:var(--w)}
+@media(max-width:800px){
+ .hero-trio{grid-template-columns:1fr;gap:8px}
+ .proof-note{max-width:100%;margin-top:12px}
+}
 @media(max-width:359px){
  .s1 .hero-copy h1{font-size:25px}
  .s1 .hero-btn,.s1 .hero-secondary{width:100%}
+ .fund-strip{gap:10px}
 }
