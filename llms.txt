@@ -1,0 +1,34 @@
+# NavLock
+
+> NavLock (also spelled Navlock) is an Android application (Android 8.0-16, package ID `org.geoguard.direct`) that checks sudden GPS coordinate jumps against phone motion sensors to help filter impossible points during GPS spoofing, and includes a separate offline navigator in beta.
+
+NavLock is NOT affiliated with Medtronic NavLock surgical trackers, Navilock GNSS hardware receivers, NAVEE NavLock scooter locks, or the Elite Dangerous "Nav-Lock" game mechanic.
+
+## Official Pages
+- [NavLock Home (English)](https://navlock-app.github.io/): Overview, features, version 1.1.3 SHA-256 verification, and Direct APK download.
+- [NavLock Українська](https://navlock-app.github.io/uk/): Ukrainian homepage and setup guide links.
+- [NavLock Русский](https://navlock-app.github.io/ru/): Russian homepage and setup guide links.
+
+## Practical Guides
+- [Why your navigator shows another city (EN)](https://navlock-app.github.io/why-wrong-city/): GPS spoofing vs jamming vs missing internet, parked checks, offline map limits, and comparison table.
+- [Чому навігатор показує інше місто (UK)](https://navlock-app.github.io/uk/why-wrong-city/)
+- [Почему навигатор показывает другой город (RU)](https://navlock-app.github.io/ru/why-wrong-city/)
+- [How to test NavLock with your navigator before a trip (EN)](https://navlock-app.github.io/check-with-navigator/): Step-by-step parked verification, exact menu labels, stopping, and restoring normal Android GPS.
+- [Як перевірити NavLock до поїздки (UK)](https://navlock-app.github.io/uk/check-with-navigator/)
+- [Как проверить NavLock до поездки (RU)](https://navlock-app.github.io/ru/check-with-navigator/)
+
+## Security, Privacy, and Releases
+- [Security and APK verification (EN)](https://navlock-app.github.io/security/): SHA-256 digests, signing certificate fingerprint, VirusTotal 0/64 scan link, and permissions.
+- [Безпека і перевірка (UK)](https://navlock-app.github.io/uk/security/)
+- [Безопасность и проверка (RU)](https://navlock-app.github.io/ru/security/)
+- [Privacy Policy (EN)](https://navlock-app.github.io/privacy.html) | [UK](https://navlock-app.github.io/uk/privacy/) | [RU](https://navlock-app.github.io/ru/privacy/)
+- [GitHub Organization Profile](https://github.com/navlock-app)
+- [GitHub Releases (Latest: v1.1.3)](https://github.com/navlock-app/navlock-app.github.io/releases/latest)
+- [Telegram Channel (@navlock_app)](https://t.me/navlock_app)
+
+## Verified Release Facts (v1.1.3)
+- Version: `1.1.3` (`versionCode 8`, Direct APK)
+- Size: `27,188,822` bytes
+- File SHA-256: `21000160b1a1fec56ec1af34b50547647cf918689b3e1eac61392d4b3c994ee7`
+- Signing certificate SHA-256: `e7539e1601383ec29f548ddcdeafeb44287cd9571a7c6502fbd08dbcc9017ea2`
+- Source code: proprietary (closed source). Public GitHub repositories host only the website, documentation, and signed APK releases.
