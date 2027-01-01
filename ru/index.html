@@ -1,18 +1,255 @@
-<!DOCTYPE html>
-<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#05070A"><title>NavLock: навигатор показывает другой город? Защита GPS для Android</title><meta name="description" content="Карта переносит в другой город? NavLock сверяет GPS с датчиками движения Android и отсеивает скачки. Офлайн-навигатор отдельно в бета-режиме."><link rel="canonical" href="https://navlock-app.github.io/ru/"><link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/"><link rel="alternate" hreflang="en" href="https://navlock-app.github.io/"><link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/"><link rel="alternate" hreflang="x-default" href="https://navlock-app.github.io/"><meta property="og:type" content="website"><meta property="og:site_name" content="NavLock"><meta property="og:title" content="NavLock: навигатор показывает другой город? Защита GPS для Android"><meta property="og:description" content="Карта переносит в другой город? NavLock сверяет GPS с датчиками движения Android и отсеивает скачки. Офлайн-навигатор отдельно в бета-режиме."><meta property="og:url" content="https://navlock-app.github.io/ru/"><meta property="og:image" content="https://navlock-app.github.io/assets/og-ru.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="NavLock: навигатор показывает другой город? Защита GPS для Android"><meta name="twitter:description" content="Карта переносит в другой город? NavLock сверяет GPS с датчиками движения Android и отсеивает скачки. Офлайн-навигатор отдельно в бета-режиме."><meta name="twitter:image" content="https://navlock-app.github.io/assets/og-ru.jpg"><script>if(!window.CSS||!CSS.supports||!CSS.supports('color','var(--ink)')||!CSS.supports('display','grid'))location.replace("/ru/lite/")</script><link rel="preload" href="/assets/fonts/Roboto.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/assets/landing.css?v=2"><link rel="stylesheet" href="/assets/motion.css?v=2"><script>if(/Telegram/i.test(navigator.userAgent)||/[#&?]tgWebAppPlatform=/.test(location.hash+location.search))document.documentElement.classList.add('tg')</script><script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","@id":"https://navlock-app.github.io/#org","name":"NavLock","alternateName":["Navlock","NavLock Android","navlock-app"],"url":"https://navlock-app.github.io/","logo":"https://navlock-app.github.io/assets/favicon-192.png","disambiguatingDescription":"Android app that checks sudden GPS jumps against phone motion sensors and includes a separate offline navigator in beta. Not affiliated with Medtronic NavLock surgical trackers, Navilock GNSS hardware, or NAVEE scooter locks.","sameAs":["https://github.com/navlock-app/navlock-app.github.io","https://github.com/navlock-app","https://t.me/navlock_app"]},{"@context":"https://schema.org","@type":"WebSite","@id":"https://navlock-app.github.io/#website","name":"NavLock","url":"https://navlock-app.github.io/","alternateName":["Navlock","NavLock Android","NavLock GPS"],"publisher":{"@id":"https://navlock-app.github.io/#org"},"sameAs":["https://github.com/navlock-app/navlock-app.github.io","https://github.com/navlock-app","https://t.me/navlock_app"]},{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NavLock","applicationCategory":"TravelApplication","operatingSystem":"Android 8.0 or later","softwareVersion":"1.1.3","inLanguage":"ru","url":"https://navlock-app.github.io/ru/","image":"https://navlock-app.github.io/assets/og-ru.jpg","downloadUrl":"https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk","description":"Сверяет резкие скачки GPS с датчиками движения телефона и отсеивает невозможные точки при подмене сигнала. Встроенный офлайн-навигатор отдельно в режиме бета.","publisher":{"@id":"https://navlock-app.github.io/#org"},"sameAs":["https://github.com/navlock-app/navlock-app.github.io","https://github.com/navlock-app","https://t.me/navlock_app"]}]</script><script src="/assets/app.js" defer></script><script src="/assets/motion.js?v=2" defer></script><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png"><link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"></head>
-<body><a class="skip" href="#features">К содержимому</a><aside class="tg-banner" data-nosnippet>Откройте в Chrome, чтобы APK скачался без обрыва <button type="button" class="tg-copy">Скопировать ссылку</button></aside><header><a class="brand" aria-label="NavLock" href="/ru/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 720" width="2400" height="720" role="img" aria-label="NavLock">
- <rect width="2400" height="720" fill="#000000"/>
- <g transform="translate(260, 150) scale(17.5)">
-  <path d="M12,3.4 A8.6,8.6 0 1,0 12,20.6 A8.6,8.6 0 1,0 12,3.4 Z" fill="none" stroke="#F8FAFC" stroke-width="2.1"/>
-  <g transform="rotate(45 12 12)">
-   <path d="M4.6,12 A7.4,3.6 0 0,0 19.4,12" fill="none" stroke="#F8FAFC" stroke-width="1.95" stroke-linecap="round"/>
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#05070a">
+<title>NavLock для Android: проверка скачков и подмены GPS</title>
+<meta name="description" content="NavLock сверяет резкие скачки GPS с датчиками движения Android и предупреждает о подмене. Офлайн-навигатор отдельно в режиме бета.">
+<link rel="canonical" href="https://navlock-app.github.io/ru/">
+<link rel="alternate" hreflang="en" href="https://navlock-app.github.io/">
+<link rel="alternate" hreflang="ru" href="https://navlock-app.github.io/ru/">
+<link rel="alternate" hreflang="uk" href="https://navlock-app.github.io/uk/">
+<link rel="alternate" hreflang="x-default" href="https://navlock-app.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NavLock">
+<meta property="og:title" content="NavLock для Android: проверка скачков и подмены GPS">
+<meta property="og:description" content="NavLock сверяет резкие скачки GPS с датчиками движения Android и предупреждает о подмене. Офлайн-навигатор отдельно в режиме бета.">
+<meta property="og:url" content="https://navlock-app.github.io/ru/">
+<meta property="og:image" content="https://navlock-app.github.io/assets/og-ru.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NavLock для Android: проверка скачков и подмены GPS">
+<meta name="twitter:description" content="NavLock сверяет резкие скачки GPS с датчиками движения Android и предупреждает о подмене. Офлайн-навигатор отдельно в режиме бета.">
+<meta name="twitter:image" content="https://navlock-app.github.io/assets/og-ru.jpg">
+<script>if(!window.CSS||!CSS.supports||!CSS.supports('color','var(--ink)')||!CSS.supports('display','grid'))location.replace("/ru/lite/")</script>
+<link rel="preload" href="/assets/fonts/Roboto.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/landing.css?v=3">
+<script>if(/Telegram/i.test(navigator.userAgent)||/[#&?]tgWebAppPlatform=/.test(location.hash+location.search))document.documentElement.classList.add('tg')</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Organization","@id":"https://navlock-app.github.io/#org","name":"NavLock","alternateName":["Navlock","NavLock Android","navlock-app"],"url":"https://navlock-app.github.io/","logo":"https://navlock-app.github.io/assets/favicon-192.png","disambiguatingDescription":"Android app that checks sudden GPS jumps against phone motion sensors and includes a separate offline navigator in beta. Not affiliated with Medtronic NavLock surgical trackers, Navilock GNSS hardware, or NAVEE scooter locks.","sameAs":["https://github.com/navlock-app/navlock-app.github.io","https://github.com/navlock-app","https://t.me/navlock_app"]},{"@context":"https://schema.org","@type":"WebSite","@id":"https://navlock-app.github.io/#website","name":"NavLock","url":"https://navlock-app.github.io/","alternateName":["Navlock","NavLock Android","NavLock GPS"],"publisher":{"@id":"https://navlock-app.github.io/#org"},"sameAs":["https://github.com/navlock-app/navlock-app.github.io","https://github.com/navlock-app","https://t.me/navlock_app"]},{"@context":"https://schema.org","@type":"SoftwareApplication","name":"NavLock","applicationCategory":"TravelApplication","operatingSystem":"Android 8.0 or later","softwareVersion":"1.1.3","inLanguage":"ru","url":"https://navlock-app.github.io/ru/","image":"https://navlock-app.github.io/assets/og-ru.jpg","downloadUrl":"https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk","fileSize":"27188822","description":"NavLock сверяет резкие скачки GPS с датчиками движения Android и предупреждает о подмене. Офлайн-навигатор отдельно в режиме бета.","publisher":{"@id":"https://navlock-app.github.io/#org"},"sameAs":["https://github.com/navlock-app/navlock-app.github.io","https://github.com/navlock-app","https://t.me/navlock_app"]}]</script>
+<script src="/assets/app.js?v=3" defer></script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+<aside class="tg-banner" data-nosnippet>Откройте страницу в Chrome, чтобы загрузка APK не прервалась. <button type="button" class="tg-copy">Скопировать ссылку</button></aside>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/ru/" aria-label="NavLock"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 720" width="2400" height="720" role="img" aria-label="NavLock"><rect width="2400" height="720" fill="#000000"/><g transform="translate(260,150) scale(17.5)"><path d="M12,3.4 A8.6,8.6 0 1,0 12,20.6 A8.6,8.6 0 1,0 12,3.4 Z" fill="none" stroke="#F8FAFC" stroke-width="2.1"/><g transform="rotate(45 12 12)"><path d="M4.6,12 A7.4,3.6 0 0,0 19.4,12" fill="none" stroke="#F8FAFC" stroke-width="1.95" stroke-linecap="round"/></g><path d="M12,9.8 A2.2,2.2 0 1,0 12,14.2 A2.2,2.2 0 1,0 12,9.8 Z" fill="#F8FAFC"/></g><text x="760" y="458" fill="#F8FAFC" font-family="Manrope,sans-serif" font-size="278" font-weight="600" letter-spacing="-7">NavLock</text></svg></a>
+    <nav id="nav" class="header-nav" aria-label="Основное меню"><a href="#scenarios">Режимы</a><a href="#setup">Настройка</a><a href="/ru/check-with-navigator/">Проверка</a><a href="/ru/security/">Безопасность</a><a href="#download">Помощь</a></nav>
+    <div class="header-langs" aria-label="Выбор языка"><a lang="en" hreflang="en" href="/">EN</a><a lang="ru" hreflang="ru" href="/ru/" aria-current="page">RU</a><a lang="uk" hreflang="uk" href="/uk/">UK</a></div>
+    <a class="btn btn-primary btn-sm header-dl" href="https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk">Скачать</a>
+    <button type="button" class="menu-btn" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <div class="hero-status">Direct APK v1.1.3 · Android 8.0-16</div>
+      <h1 id="hero-title">Проверка скачков GPS на Android</h1>
+      <p class="lead">NavLock сверяет координаты с датчиками движения телефона и предупреждает о подмене. Встроенный офлайн-навигатор работает отдельно в режиме бета.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk">Скачать для Android</a>
+        <a class="btn" href="/ru/check-with-navigator/">Как настроить со своим навигатором</a>
+      </div>
+      <p class="hero-meta">Версия <strong>1.1.3</strong> · 27 188 822 байт (25,9 МиБ) · Android 8.0-16 · без root · <a href="/ru/security/#verify">Проверка файла и VirusTotal 0/64</a></p>
+      <div class="hero-links"><button type="button" data-open="install">Как установить</button><a href="/ru/why-wrong-city/">Почему другой город</a><a href="https://github.com/navlock-app/navlock-app.github.io/releases/latest" rel="noopener noreferrer">GitHub Releases</a><a href="https://t.me/navlock_app" rel="noopener noreferrer">Telegram</a></div>
+      <p class="hero-internet">Для первого запуска и редкой проверки правил доступа иногда нужен интернет (до 30 дней без сети после проверки). Карты для офлайн-навигатора скачиваются заранее.</p>
+    </div>
+    <div class="hero-stage">
+      <div class="stage-core">
+        <div class="demo-box">
+          <div class="demo-head">
+            <span class="demo-label">Демонстрация</span>
+            <fieldset class="demo-toggle" style="border:0;margin:0;padding:2px">
+              <legend class="sr-only">Демонстрация</legend>
+              <input type="radio" id="demo-jump" name="demo-mode" checked>
+              <label for="demo-jump">Скачок GPS</label>
+              <input type="radio" id="demo-normal" name="demo-mode">
+              <label for="demo-normal">Обычный сигнал</label>
+            </fieldset>
+          </div>
+          <div class="demo-map-wrap"><svg class="demo-map" viewBox="0 0 420 270" role="img" aria-label="Схематичная карта: сравнение исходной точки GPS и расчётной позиции NavLock">
+  <rect width="420" height="270" fill="#070b0f"/>
+  <path d="M22 34h82v56H22zM122 22h92v48h-92zM236 22h76v52h-76zM330 22h68v64h-68zM22 108h66v44H22zM108 86h96v56h-96zM224 94h86v42h-86zM328 106h70v48h-70zM24 186h88v60H24zM132 184h78v62h-78zM232 178h92v68h-92zM344 176h54v70h-54z" fill="#0f151d"/>
+  <path d="M236 22h76v52h-76z" fill="#0d1a19"/>
+  <g fill="none" stroke="#1e2936" stroke-width="1.5">
+    <path d="M0 78h420M0 144h420M0 218h420"/>
+    <path d="M114 0v270M218 0v270M318 0v270"/>
   </g>
-  <path d="M12,9.8 A2.2,2.2 0 1,0 12,14.2 A2.2,2.2 0 1,0 12,9.8 Z" fill="#F8FAFC"/>
- </g>
- <text x="760" y="458" fill="#F8FAFC" font-family="Manrope, sans-serif" font-size="278" font-weight="600" letter-spacing="-7">NavLock</text>
-</svg></a><nav id="nav" aria-label="Меню"><a href="#features">Как работает</a><a href="/ru/check-with-navigator/">Проверка</a><a href="/ru/security/">Безопасность</a><a href="/ru/privacy/">Приватность</a><a href="#fund">Поддержка</a></nav><a class="nav-dl pill" href="https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk">Скачать</a><button class="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav"><i></i><i></i></button></header>
-<main><section class="scene s1" id="home" aria-labelledby="title1"><div class="art art-1"><div class="gg-visual"><div aria-hidden="true" class="gg-relief"><img class="gg-terrain-far" src="/assets/relief-far.svg" alt="" width="1200" height="350"><img class="gg-terrain-near" src="/assets/relief-near.svg" alt="" width="1200" height="350"></div></div></div><div class="hero-copy"><h1 id="title1">До поворота 200 метров. Почему на карте вы уже в другой стране?</h1><p class="hero-lead">NavLock помогает не сбиться с маршрута при подмене GPS. Приложение сверяет координаты с датчиками движения телефона и отсеивает невозможные скачки. Встроенный офлайн-навигатор работает отдельно в режиме бета.</p><div class="download-wrap"><div class="hero-cta-row"><a class="pill primary hero-btn" href="https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk">Скачать для Android</a><a class="pill hero-secondary" href="/ru/check-with-navigator/">Как проверить свой навигатор</a></div><div class="hero-links"><button type="button" class="hero-tg" data-open="install" style="background:none;border:0;padding:0">Как установить</button><a class="hero-tg" href="/ru/why-wrong-city/">Почему карта показывает другой город</a><a class="hero-tg" href="https://t.me/navlock_app" rel="noopener noreferrer">Telegram</a><a class="hero-tg" href="https://github.com/navlock-app/navlock-app.github.io/releases/latest" rel="noopener noreferrer">GitHub Releases</a></div><div aria-hidden="true" class="qr-preview"><img src="/assets/qr-ru.svg" width="130" height="130" alt=""><span>Наведите камеру телефона, чтобы открыть эту страницу.</span></div></div><div class="hero-trio"><div><strong>Скачок координат (спуфинг)</strong><p>Спуфинг: внешний сильный радиосигнал переносит метку в другой город, хотя спутники выглядят исправными. Не каждый скачок является намеренной подменой.</p></div><div><strong>Нет сигнала (помехи или тоннель)</strong><p>Спутники пропадают или слабеют, и телефон не может определить точку.</p></div><div><strong>Нет интернета</strong><p>Перестают грузиться онлайн-тайлы и поиск, но сам GPS продолжает работать со скачанными офлайн-картами.</p></div></div><div class="hero-scenarios"><div class="hero-scenario"><h2>1. Вместе с привычным навигатором</h2><p>Проверка скачков и передача отфильтрованной позиции в другие карты включаются раздельно. Проверьте работу на стоянке: часть приложений такси, доставки и банков ограничивает режим фиктивных координат Android.</p></div><div class="hero-scenario"><h2>2. Встроенный офлайн-навигатор (бета)</h2><p>Заранее скачайте только нужные регионы карты. В бета-версии нет пробок и камер.</p></div></div><details class="hero-verify"><summary>Версия 1.1.3 и проверка файла</summary><p>Опубликованный файл: <code>1.1.3</code> Direct APK (<code>27 188 822</code> байт, Android 8.0–16, без root, без рекламы и регистрации в 1.1.3). Для первого запуска и редкой проверки правил доступа иногда нужен интернет (до 30 дней без сети после проверки). Условия: <a href="/docs/PROPRIETARY_NOTICE.md">PROPRIETARY_NOTICE.md</a>.</p><p>SHA-256: <code>21000160b1a1fec56ec1af34b50547647cf918689b3e1eac61392d4b3c994ee7</code><br>Сертификат: <code>e7539e1601383ec29f548ddcdeafeb44287cd9571a7c6502fbd08dbcc9017ea2</code></p><p><a href="/ru/security/#verify">Полная инструкция проверки и отчёт VirusTotal 0/64</a>.</p></details></div><small class="hero-foot">Android 8.0–16, без root.<br>200 м выше описывают ситуацию, а не порог срабатывания.</small><span class="counter"><span>01</span> / 06</span></section><div class="scene-track motion-track proof-pin-track"><section class="scene s2" id="features" aria-labelledby="title2"><div class="art art-2"><div class="gg-visual"><div aria-hidden="true" class="gg-relief"><img loading="lazy" decoding="async" class="gg-terrain-far" src="/assets/relief-far.svg" alt="" width="1200" height="350"><img loading="lazy" decoding="async" class="gg-terrain-near" src="/assets/relief-near.svg" alt="" width="1200" height="350"></div><svg class="gg-trajectories" aria-hidden="true" viewBox="0 0 1344 756" preserveAspectRatio="none"><defs><linearGradient id="ggline"><stop stop-color="#cbd5e1" stop-opacity="0"/><stop offset=".35" stop-color="#f8fafc"/><stop offset=".65" stop-color="#f8fafc"/><stop offset="1" stop-color="#cbd5e1" stop-opacity="0"/></linearGradient><path id="ggcurve" d="M-25 527 C138 432 207 387 359 419 S608 619 804 469 975 407 1112 386 1292 309 1363 269"/></defs><path d="M140 441 Q274 365 431 425 C507 456 535 317 584 366 S621 463 704 412 809 392 876 395" fill="none" stroke="#8e96a4" opacity=".36" stroke-width="3" stroke-dasharray="6 8"/><g class="gg-road"><use href="#ggcurve" stroke-width="28" opacity=".035"/><use href="#ggcurve" stroke-width="19" opacity=".065"/><use href="#ggcurve" stroke-width="10" opacity=".13"/><use href="#ggcurve" stroke-width="4.5" opacity="1"/></g></svg><div class="gg-pair" role="group" aria-label="Изменить фокус сравнения"><button type="button" class="gg-phone gg-before" data-focus="before" aria-label="Имитация переноса в Лиму" aria-pressed="false"><img alt="Тестовый перенос метки в Лиму в Google Картах" src="/assets/gmaps_before_spoof.webp" srcset="/assets/gmaps_before_spoof.webp 520w, /assets/gmaps_before_spoof_full.webp 720w" sizes="(max-width:800px) 45vw, 17vw" width="520" height="897" loading="lazy"></button><button type="button" class="gg-phone gg-after" data-focus="after" aria-label="Точка в Киеве (тестовый кадр)" aria-pressed="true"><img alt="Обычная точка в Киеве в тестовом кадре Google Карт" src="/assets/gmaps_after_navlock.webp" srcset="/assets/gmaps_after_navlock.webp 520w, /assets/gmaps_after_navlock_full.webp 720w" sizes="(max-width:800px) 45vw, 17vw" width="520" height="897" loading="lazy"></button><span class="gg-phone-label" aria-hidden="true"></span></div></div></div><div class="sec-copy"><h2 id="title2">Одну точку показал телефон,<br>вторую рассчитал NavLock</h2><p>На карте сравнения внутри NavLock отдельно показаны «GPS телефона» и «Безопасная позиция». Два кадра Google Карт рядом: тестовая имитация с ручной подстановкой координат от 24 декабря 2026 года (Киев и Лима), а не живой дорожный заезд.</p><div class="proof-note"><img src="/assets/navlock_v113_weak_signal.webp" alt="Экран NavLock 1.1.3 со статусом Сигнал ослаблен при нехватке данных" width="64" height="139" loading="lazy"><span><strong>Если данных не хватает (реальный кадр v1.1.3)</strong>Приложение честно показывает «Сигнал ослаблен» и ждёт подтверждённый сигнал, не выдавая догадку за точное положение.</span></div></div><span class="counter"><span>02</span> / 06</span></section></div><div class="scene-track motion-track"><section class="scene s3" id="offline" aria-labelledby="title3"><div class="art art-3"><div class="gg-visual"><div aria-hidden="true" class="gg-relief"><img loading="lazy" decoding="async" class="gg-terrain-far" src="/assets/relief-far.svg" alt="" width="1200" height="350"><img loading="lazy" decoding="async" class="gg-terrain-near" src="/assets/relief-near.svg" alt="" width="1200" height="350"></div><div aria-hidden="true" class="gg-stack"><div class="gg-stack-core"><div class="gg-sheet gg-map"><div class="gg-surface"><img src="/assets/europe-outline.svg" alt="" loading="lazy"></div></div><div class="gg-sheet gg-way"><div class="gg-surface"><svg viewBox="0 0 400 400" preserveAspectRatio="none"><path id="gg-flow" d="M9 107C86 48 113 115 101 194S85 310 133 313 195 296 242 265 315 223 346 246 371 296 402 303"/></svg><i class="gg-route-light"></i></div></div><div class="gg-sheet gg-cap"><div class="gg-surface"></div></div></div></div></div></div><div class="sec-copy"><h2 id="title3">Офлайн-навигатор<br>в режиме бета</h2><p>Каталог из 49 регионов Европы и 310 197 населённых пунктов (GeoNames). Скачивайте только нужные регионы заранее. Сама по себе сохранённая карта не исправляет подмену GPS: она нужна для отображения дорог без сети вместе с проверкой сигнала. Работает и на старом Android.</p></div><span class="counter"><span>03</span> / 06</span></section></div><div class="scene-track motion-track"><section class="scene s4" id="signal" aria-labelledby="title4"><div class="art art-4"><div class="gg-visual"><div aria-hidden="true" class="gg-relief"><img loading="lazy" decoding="async" class="gg-terrain-far" src="/assets/relief-far.svg" alt="" width="1200" height="350"><img loading="lazy" decoding="async" class="gg-terrain-near" src="/assets/relief-near.svg" alt="" width="1200" height="350"></div><div class="gg-optics" aria-hidden="true"><div class="gg-waves"><img class="gg-wave-a" alt="" loading="lazy" width="620" height="296" src="/assets/wave-bank-0.svg"><img class="gg-wave-b" alt="" loading="lazy" width="620" height="296" src="/assets/wave-bank-1.svg"></div><div class="gg-lens"><img src="/assets/frosted-optic.svg" alt="" width="250" height="444"></div><div class="gg-beam"></div></div></div></div><div class="sec-copy"><h2 id="title4">Проверка сигнала на телефоне</h2><p>12 проверок GPS, датчики движения и голосовые подсказки без микрофона и облака. При долгом отсутствии сигнала инерциальный расчёт накапливает ошибку: всегда ориентируйтесь на знаки.</p></div><span class="counter"><span>04</span> / 06</span></section></div><div class="scene-track motion-track"><section class="scene s5" id="privacy" aria-labelledby="title5"><div class="art art-5"><div class="gg-visual"><div aria-hidden="true" class="gg-relief"><img loading="lazy" decoding="async" class="gg-terrain-far" src="/assets/relief-far.svg" alt="" width="1200" height="350"><img loading="lazy" decoding="async" class="gg-terrain-near" src="/assets/relief-near.svg" alt="" width="1200" height="350"></div><div aria-hidden="true" class="gg-orbital"><div class="gg-sphere-glow"></div><img class="gg-ring gg-ring-back" src="/assets/orbit-back-vector.svg" alt="" width="640" height="400"><img class="gg-orb" src="/assets/frosted-sphere.svg" alt="" width="400" height="400"><img class="gg-ring gg-ring-front" src="/assets/orbit-front-vector.svg" alt="" width="640" height="400"></div></div></div><div class="sec-copy"><h2 id="title5">Ваши поездки остаются<br>на телефоне</h2><p>Записанные треки остаются в телефоне. Онлайн-маршрут спрашивает разрешение перед отправкой старта, финиша и промежуточных точек. Онлайн-поиск мест выключен по умолчанию. Для проверки статичных правил доступа и обновлений иногда нужен интернет (до 30 дней без сети после проверки).</p><ul class="pledges"><li>Без регистрации в версии 1.1.3</li><li>Без доступа к микрофону</li><li>Без фонового доступа к геопозиции</li></ul></div><span class="counter"><span>05</span> / 06</span></section></div><section class="scene s6" id="fund" aria-labelledby="title6"><div class="art art-6"><div class="gg-visual"><div aria-hidden="true" class="gg-relief"><img loading="lazy" decoding="async" class="gg-terrain-far" src="/assets/relief-far.svg" alt="" width="1200" height="350"><img loading="lazy" decoding="async" class="gg-terrain-near" src="/assets/relief-near.svg" alt="" width="1200" height="350"></div></div></div><div class="fund-inner"><div class="sec-copy"><h2 id="title6">NavLock 1.1.3 для Android</h2><p>В выпуске 1.1.3 нет рекламы и регистрации. Перед поездкой изучите короткие инструкции и проверку файла.</p></div><div class="fund-strip"><a class="pill primary" href="https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk">Скачать для Android</a><a class="pill" href="https://t.me/navlock_app" rel="noopener noreferrer">Telegram-канал</a><button class="pill" data-open="support">Поддержать проект</button></div><div class="guide-links"><a href="/ru/why-wrong-city/">Почему карта показывает другой город</a><a href="/ru/check-with-navigator/">Как проверить до поездки</a><a href="/ru/security/">Безопасность и проверка</a></div><p class="status-note"><strong>Обновление:</strong> версия 1.1.3 ставится поверх прошлых сборок с сохранением настроек и карт. Условия распространения: <a href="/docs/PROPRIETARY_NOTICE.md">PROPRIETARY_NOTICE.md</a>.</p><div class="faq"><details><summary>Нужны ли root-права?</summary><p>Нет. NavLock использует стандартные настройки Android. При первом запуске разрешите доступ к местоположению и пройдите шаги на стоянке. Защиту можно выключить кнопкой «Стоп» в любой момент.</p></details><details><summary>Как связаны проверка сигнала и другие навигаторы?</summary><p>Это две отдельные настройки. Можно оставить только оповещения о скачках или дополнительно включить «Передавать верные координаты в карты» через штатный режим фиктивного местоположения Android. Часть приложений такси, доставки и банков его ограничивает. Всегда проверяйте на стоянке и при необходимости возвращайте «Нет» в меню «Для разработчиков».</p></details><details><summary>Что уходит в интернет и как расходуется батарея?</summary><p>Записанные треки остаются в телефоне, фонового запроса местоположения нет. В Direct 1.1.3 по умолчанию включена отключаемая диагностика Firebase Analytics и Crashlytics (Настройки → Система; без рекламного ID, координат, SSID, BSSID и MAC). Подробнее в <a href="/ru/privacy/">политике конфиденциальности</a>. В поездке заряд расходуют экран, датчики и расчёт маршрута.</p></details></div></div><footer><nav aria-label="Разделы"><a href="/ru/why-wrong-city/">Другой город</a><a href="/ru/check-with-navigator/">Проверка</a><a href="/ru/security/">Безопасность</a><a href="/ru/privacy/">Приватность</a><a href="https://github.com/navlock-app/navlock-app.github.io" rel="me noopener noreferrer">GitHub</a><a href="https://github.com/navlock-app/navlock-app.github.io/releases/latest">Releases</a><a href="https://t.me/navlock_app" rel="me noopener noreferrer">Telegram</a><a href="/ru/lite/">Лёгкая версия</a></nav><nav class="langs" aria-label="Язык"><a lang="en" hreflang="en" href="/">EN</a><a lang="ru" hreflang="ru" href="/ru/" aria-current="page">RU</a><a lang="uk" hreflang="uk" href="/uk/">UK</a></nav></footer><span class="counter"><span>06</span> / 06</span></section></main>
-<dialog id="install" aria-labelledby="installT" data-nosnippet><button class="close" aria-label="Закрыть">×</button><h2 id="installT">Как установить NavLock 1.1.3</h2><ol class="install-steps"><li>Скачайте Direct APK по кнопке ниже (27 188 822 байт).</li><li>Если открыли ссылку внутри Telegram, откройте страницу в Chrome или другом браузере, чтобы загрузка не прервалась.</li><li>Разрешите установку из браузера или файлового менеджера, когда Android спросит.</li><li>Откройте NavLock на стоянке и пройдите 6 шагов мастера настройки.</li><li>Перед включением передачи координат прочитайте <a href="/ru/check-with-navigator/">как проверить NavLock со своим навигатором до поездки</a>.</li></ol><a class="pill primary" href="https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk">Скачать для Android</a><a class="quiet" href="/ru/security/#verify">Сверить подпись и SHA-256</a></dialog>
-<dialog id="download" aria-labelledby="downloadT"><button class="close" aria-label="Закрыть">×</button><h2 id="downloadT">Скачать NavLock 1.1.3</h2><div class="qr-full"><img width="176" height="176" src="/assets/qr-ru.svg" alt="QR"><p>Наведите камеру телефона, чтобы открыть эту страницу.</p></div><p>Direct APK для Android 8.0–16. Без root.</p><a class="pill primary" href="https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk">Скачать APK</a><a class="quiet" href="/ru/check-with-navigator/">Как проверить до поездки</a><a class="quiet" href="https://t.me/navlock_app" rel="noopener noreferrer">Telegram-канал</a><a class="quiet" href="/ru/security/">Безопасность и проверка</a></dialog>
-<dialog id="support" aria-labelledby="supportT"><button class="close" aria-label="Закрыть">×</button><h2 id="supportT">Поддержать NavLock</h2><p>Лучшая помощь проекту: сообщить об ошибке или отправить официальную ссылку знакомому водителю.</p><p><a class="pill" href="https://github.com/navlock-app/navlock-app.github.io/issues">Сообщить об ошибке на GitHub</a></p><p>Добровольный перевод (проверьте сеть перед отправкой):</p><div class="wallet"><h3>USDT (TON)</h3><code>UQBSpcIbvM9U9k6c827cjP4OJl1rCzFMCyh-LLORP-5xT2bV</code><button class="pill copy" data-copy="UQBSpcIbvM9U9k6c827cjP4OJl1rCzFMCyh-LLORP-5xT2bV">Скопировать</button> <a class="pill" href="ton://transfer/UQBSpcIbvM9U9k6c827cjP4OJl1rCzFMCyh-LLORP-5xT2bV">TON-кошелёк</a></div><div class="wallet"><h3>USDT (TRC-20)</h3><code>TAiRgmVs81F7UPBJWG4jnQVvfhW934K4We</code><button class="pill copy" data-copy="TAiRgmVs81F7UPBJWG4jnQVvfhW934K4We">Скопировать</button></div></dialog><output id="announce" aria-live="polite" data-ok="Скопировано" data-fail="Выделите и скопируйте вручную."></output>
-</body></html>
+  <g fill="none" stroke-linecap="round">
+    <path d="M-8 176 C84 166 118 164 172 158 S298 142 428 118" stroke="#334155" stroke-width="11"/>
+    <path d="M-8 176 C84 166 118 164 172 158 S298 142 428 118" stroke="#475569" stroke-width="1" stroke-dasharray="6 8" opacity=".55"/>
+    <path d="M168 0 C172 78 168 122 162 270" stroke="#26323f" stroke-width="6"/>
+  </g>
+  <g class="jump-link">
+    <line x1="132" y1="162" x2="294" y2="78" stroke="#f87171" stroke-width="2" stroke-dasharray="5 5"/>
+    <rect x="176" y="96" width="66" height="19" rx="5" fill="#070b0f" stroke="rgba(248,113,113,.45)"/>
+    <text x="209" y="109" fill="#fecaca" font-family="JetBrains Mono,monospace" font-size="10.5" text-anchor="middle">скачок</text>
+  </g>
+  <g transform="translate(132,162)">
+    <circle class="safe-ring" r="22" fill="none" stroke="#7fd6ce" stroke-width="1.5" opacity=".8"/>
+    <circle r="11" fill="#051412" stroke="#7fd6ce" stroke-width="2.5"/>
+    <circle r="4" fill="#7fd6ce"/>
+    <rect x="-42" y="18" width="84" height="20" rx="5" fill="#05070a" stroke="rgba(127,214,206,.45)"/>
+    <text x="0" y="32" fill="#e2f7f5" font-family="JetBrains Mono,monospace" font-size="10.5" text-anchor="middle">NavLock</text>
+  </g>
+  <g class="raw-marker">
+    <g transform="translate(132,162)">
+      <circle r="14" fill="rgba(248,113,113,.16)"/>
+      <circle r="7" fill="#f87171" stroke="#05070a" stroke-width="2"/>
+      <rect x="-34" y="-33" width="68" height="20" rx="5" fill="#05070a" stroke="rgba(248,113,113,.6)"/>
+      <text x="0" y="-19" fill="#fecaca" font-family="JetBrains Mono,monospace" font-size="10.5" text-anchor="middle">GPS</text>
+    </g>
+  </g>
+</svg></div>
+          <div class="demo-legend">
+            <span class="legend-item"><span class="dot dot-raw" aria-hidden="true"></span>Исходная точка (GPS)</span>
+            <span class="legend-item"><span class="dot dot-safe" aria-hidden="true"></span>Расчётная точка (NavLock)</span>
+          </div>
+          <p class="demo-note"><span class="state-jump"><strong>Демонстрация:</strong> при скачке координат метка GPS уходит с улицы, а NavLock удерживает расчётную позицию по датчикам и предупреждает водителя. Реальных координат на схеме нет.</span><span class="state-ok"><strong>Демонстрация:</strong> при согласованном сигнале исходная точка GPS и расчёт NavLock совпадают на дороге. Реальных координат на схеме нет.</span></p>
+        </div>
+        <figure class="hero-phone">
+          <div class="hero-phone-frame">
+            <img src="/assets/screens/monitor-ru.webp" width="540" height="1200" fetchpriority="high" decoding="async" alt="Экран Монитор NavLock 1.1.3: статус В работе, переключатель защиты и навигатора БЕТА, выбор профиля и кнопки Сброс GPS и Точка старта">
+          </div>
+          <figcaption>Реальный экран NavLock 1.1.3 («Монитор», русский интерфейс).</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="scenarios" aria-labelledby="sc-title">
+    <div class="band-head">
+      <p class="eyebrow">01 / Сценарии</p>
+      <h2 id="sc-title">Три способа работы с NavLock</h2>
+      <p class="lead">Проверка спутников и передача координат в другие карты включаются независимо.</p>
+    </div>
+    <div class="scenarios"><article class="scenario-row"><span class="scenario-num">01</span><h3>Только предупреждения</h3><p>Без меню «Для разработчиков» и без подмены системной геолокации. NavLock следит за датчиками и предупреждает звуком и уведомлением, если координаты резко скачут.</p></article><article class="scenario-row"><span class="scenario-num">02</span><h3>Вместе с привычным навигатором</h3><p>Передача отфильтрованной точки включается отдельным переключателем через штатный режим фиктивного местоположения Android. Проверьте совместимость на стоянке: часть приложений такси, доставки и банков этот режим ограничивает.</p></article><article class="scenario-row"><span class="scenario-num">03</span><h3>Встроенный офлайн-навигатор (бета)</h3><p>Каталог из 49 регионов Европы и 310 197 населённых пунктов (GeoNames). Меню разработчика не нужно, достаточно заранее скачать нужный регион. В бета-версии нет пробок, камер и ДТП.</p></article></div>
+  </section>
+
+  <section class="band" id="setup" aria-labelledby="st-title">
+    <div class="band-head">
+      <p class="eyebrow">02 / Настройка на стоянке</p>
+      <h2 id="st-title">Реальные экраны мастера 1.1.3</h2>
+      <p class="lead">Вся первичная настройка проходит за 6 шагов. Ниже показаны ключевые экраны текущей версии.</p>
+    </div>
+    <div class="screens-grid"><figure class="screen-card"><img src="/assets/screens/step1-mode-ru.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Экран выбора режима NavLock 1.1.3"><figcaption><span class="step-tag">Шаг 1 из 6</span><strong>Выбор режима</strong>Защита GPS для других карт, встроенный навигатор или оба варианта сразу.</figcaption></figure><figure class="screen-card"><img src="/assets/screens/step3-battery-ru.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Экран настройки батареи NavLock 1.1.3"><figcaption><span class="step-tag">Шаг 3 из 6</span><strong>Работа в фоне</strong>Инструкция для производителя телефона, чтобы Android не закрывал службу.</figcaption></figure><figure class="screen-card"><img src="/assets/screens/step4-navigator-ru.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Экран подключения других карт NavLock 1.1.3"><figcaption><span class="step-tag">Шаг 4 из 6</span><strong>Другие карты (по желанию)</strong>Выбор NavLock в параметрах разработчика или пропуск для работы только с оповещениями.</figcaption></figure><figure class="screen-card"><img src="/assets/screens/step6-region-ru.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Экран загрузки региона NavLock 1.1.3"><figcaption><span class="step-tag">Шаг 6 из 6</span><strong>Офлайн-регион</strong>Ручной выбор страны, если GPS ещё не определился. Автозагрузка не запускается.</figcaption></figure></div>
+    <p class="strip-note">Снимки сделаны на реальном телефоне с NavLock 1.1.3 (vc=8). Координаты на экранах отсутствуют.</p>
+  </section>
+
+  <section class="band" id="statuses" aria-labelledby="stat-title">
+    <div class="band-head">
+      <p class="eyebrow">03 / Справочник статусов</p>
+      <h2 id="stat-title">Что пишет приложение на экране</h2>
+      <p class="lead">Точные формулировки из русского интерфейса NavLock 1.1.3 и что делать при каждом статусе.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th scope="col">Статус</th><th scope="col">Что происходит</th><th scope="col">Действие</th></tr></thead>
+        <tbody><tr><th scope="row"><span class="pill-status st-ok">Защита активна</span></th><td>Спутники согласуются с датчиками движения телефона.</td><td>Ехать в обычном режиме, следить за знаками.</td></tr><tr><th scope="row"><span class="pill-status st-warn">Сигнал ослаблен</span></th><td>Спутников мало или данных для подтверждения недостаточно. В карты пока идёт обычный GPS.</td><td>Дождаться открытого неба или снизить зависимость от карты.</td></tr><tr><th scope="row"><span class="pill-status st-warn">Подозрение на аномалию</span></th><td>Обнаружены несоответствия в сигнале, идёт дополнительная проверка.</td><td>Посмотреть на дорогу и сравнить со вторым приложением на стоянке.</td></tr><tr><th scope="row"><span class="pill-status st-err">Подмена координат</span></th><td>Входящие координаты противоречат движению или времени приёмника.</td><td>Сверять маршрут по знакам. При старте внутри зоны подмены задать «Точка старта».</td></tr><tr><th scope="row"><span class="pill-status st-err">Глушение сигнала</span></th><td>Уровень радиошума мешает расчёту спутниковой позиции.</td><td>Ожидать восстановления сигнала; при долгом сбое датчики накапливают ошибку.</td></tr><tr><th scope="row"><span class="pill-status st-idle">Нет сигнала / Ожидание</span></th><td>Надёжного спутникового решения пока нет (туннель, паркинг, холодный старт).</td><td>Выйти на открытое место и подождать первого подтверждения.</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="band" id="comparison" aria-labelledby="cmp-title">
+    <div class="compare-grid">
+      <div>
+        <p class="eyebrow">04 / Проверка на стенде</p>
+        <h2 id="cmp-title">Сравнение двух кадров и слабого сигнала</h2>
+        <p class="lead">Два кадра Google Карт ниже: тестовая имитация с ручной подстановкой координат от 24 декабря 2026 года (Киев и Лима). Это не живой дорожный заезд.</p>
+        <div class="weak-proof">
+          <img src="/assets/navlock_v113_weak_signal.webp" width="64" height="139" loading="lazy" decoding="async" alt="Экран NavLock 1.1.3 со статусом Signal weakened">
+          <p><strong>Когда данных не хватает (реальный кадр v1.1.3)</strong>На стенде Android 15 (31.12.2026) без подтверждённых спутников приложение показывает «Сигнал ослаблен» и сообщает, что используется обычный GPS телефона.</p>
+        </div>
+      </div>
+      <div class="phone-pair" role="group" aria-label="Сравнение двух кадров и слабого сигнала">
+        <button type="button" class="pair-card" aria-pressed="false">
+          <img src="/assets/gmaps_before_spoof.webp" srcset="/assets/gmaps_before_spoof.webp 520w, /assets/gmaps_before_spoof_full.webp 720w" sizes="(max-width:800px) 45vw, 240px" width="520" height="897" loading="lazy" decoding="async" alt="Подставленная точка (Лима)">
+          <span><strong>Подставленная точка (Лима)</strong>Имитация скачка в Google Картах, тестовый кадр.</span>
+        </button>
+        <button type="button" class="pair-card" aria-pressed="true">
+          <img src="/assets/gmaps_after_navlock.webp" srcset="/assets/gmaps_after_navlock.webp 520w, /assets/gmaps_after_navlock_full.webp 720w" sizes="(max-width:800px) 45vw, 240px" width="520" height="897" loading="lazy" decoding="async" alt="Точка в Киеве">
+          <span><strong>Точка в Киеве</strong>Обычная позиция в тестовом кадре сравнения.</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="guides" aria-labelledby="gd-title">
+    <div class="band-head">
+      <p class="eyebrow">05 / Инструкции и ограничения</p>
+      <h2 id="gd-title">Подробные руководства перед поездкой</h2>
+    </div>
+    <div class="guides-grid"><a class="guide-card" href="/ru/why-wrong-city/"><span class="guide-tag">Руководство 1</span><h3>Почему навигатор показывает другой город</h3><p>Схема трёх сбоев (скачок, нет сигнала, нет интернета) и три проверки на стоянке без установки программ.</p><span class="guide-go">Читать инструкцию</span></a><a class="guide-card" href="/ru/check-with-navigator/"><span class="guide-tag">Руководство 2</span><h3>Как проверить со своим навигатором</h3><p>Скриншоты шагов NavLock 1.1.3, действия при отказе такси или банка и возврат обычного GPS.</p><span class="guide-go">Открыть шаги</span></a><a class="guide-card" href="/ru/security/"><span class="guide-tag">Безопасность</span><h3>Проверка APK, разрешения и диагностика</h3><p>Наглядная проверка размера, SHA-256, сертификата, снимка VirusTotal 0/64 и отключение диагностики.</p><span class="guide-go">Проверить файл</span></a></div>
+    <div class="limits-grid">
+      <div class="panel"><h3>Честные ограничения версии 1.1.3</h3><ul class="clean-list"><li>Часть приложений такси, доставки и банков ограничивает режим фиктивных координат Android. NavLock не обходит их проверки.</li><li>При долгом пропадании спутникового сигнала инерциальный расчёт накапливает ошибку. Всегда ориентируйтесь на знаки.</li><li>Встроенный офлайн-навигатор работает в бета-режиме: пробок, камер и ДТП в нём нет.</li><li>На версии 1.1.3 живой дорожный заезд (T7), а также Huawei HMS и microG ещё не проверялись.</li><li>Каталог из 49 регионов Европы целиком занимает 28,35 ГБ. Скачивайте только нужные страны.</li></ul></div>
+      <div class="panel"><h3>Приватность и интернет</h3><ul class="clean-list"><li>Записанные треки поездок остаются на телефоне. Доступа к микрофону и фоновой геолокации нет.</li><li>Регистрации и рекламы в версии 1.1.3 нет.</li><li>Онлайн-маршрут спрашивает подтверждение перед отправкой старта, финиша и промежуточных точек. Онлайн-поиск мест выключен по умолчанию.</li><li>В Direct 1.1.3 по умолчанию включена отключаемая диагностика Firebase Analytics и Crashlytics (Настройки → Система; рекламный ID удалён; координаты, SSID, BSSID и MAC вырезаются).</li></ul></div>
+    </div>
+  </section>
+
+  <section class="band" id="download" aria-labelledby="dl-title">
+    <div class="download-panel">
+      <div>
+        <p class="eyebrow">06 / Загрузка и помощь</p>
+        <h2 id="dl-title">Официальная загрузка NavLock 1.1.3</h2>
+        <p class="lead">Прямой подписанный файл ставится поверх прошлых сборок с сохранением настроек и скачанных карт. Версия для Google Play в магазине пока не опубликована.</p>
+        <div class="download-actions">
+          <a class="btn btn-primary" href="https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk">Скачать для Android</a>
+          <a class="btn" href="/ru/security/#verify">Сверить подпись и SHA-256</a>
+        </div>
+        <details class="verify-details">
+          <summary>Технические данные для сверки файла (SHA-256 и сертификат)</summary>
+          <p>Пакет Android: <code>org.geoguard.direct</code> (сохранён для совместимости обновлений). Размер: <code>27 188 822</code> байт. Android 8.0-16.</p><p>SHA-256 файла:<br><code>21000160b1a1fec56ec1af34b50547647cf918689b3e1eac61392d4b3c994ee7</code></p><p>SHA-256 сертификата подписи:<br><code>e7539e1601383ec29f548ddcdeafeb44287cd9571a7c6502fbd08dbcc9017ea2</code></p><p><a href="https://www.virustotal.com/gui/file/21000160b1a1fec56ec1af34b50547647cf918689b3e1eac61392d4b3c994ee7" rel="noopener noreferrer">Отчёт VirusTotal (0/64, 31.12.2026)</a> · <a href="/ru/security/#verify">Как проверить вручную</a></p>
+        </details>
+      </div>
+      <ul class="help-list"><li><a href="https://t.me/navlock_app" rel="noopener noreferrer"><span>Telegram-канал (@navlock_app)</span><span aria-hidden="true">↗</span></a></li><li><a href="https://4pda.to/forum/index.php?showtopic=1133158" rel="noopener noreferrer"><span>Обсуждение на 4PDA</span><span aria-hidden="true">↗</span></a></li><li><a href="https://github.com/navlock-app/navlock-app.github.io/releases/latest" rel="noopener noreferrer"><span>GitHub Releases (только Direct APK)</span><span aria-hidden="true">↗</span></a></li><li><a href="https://github.com/navlock-app/navlock-app.github.io/issues" rel="noopener noreferrer"><span>Сообщить об ошибке на GitHub</span><span aria-hidden="true">↗</span></a></li><li><button type="button" data-open="support"><span>Добровольная поддержка (USDT)</span><span aria-hidden="true">+</span></button></li></ul>
+    </div>
+    <p class="terms-note"><strong>Условия использования:</strong> NavLock: проприетарное ПО с закрытым исходным кодом. Водители и курьеры могут пользоваться NavLock на работе. Организации могут устанавливать приложение на служебные телефоны для внутреннего использования. Перепродажа и встраивание в другие продукты не разрешены. Полный текст: <a href="/docs/PROPRIETARY_NOTICE.md">PROPRIETARY_NOTICE.md</a>.</p>
+    <div class="faq"><details><summary>Нужны ли root-права?</summary><p>Нет. NavLock работает через стандартные разрешения Android. Вся настройка выполняется на стоянке, а службу можно остановить кнопкой «Стоп» в любой момент.</p></details><details><summary>Как вернуть обычный GPS Android?</summary><p>Нажмите «Стоп» в NavLock, затем откройте Настройки Android → Для разработчиков → Приложение для фиктивных местоположений и выберите «Нет».</p></details><details><summary>Можно ли пользоваться навигатором без меню разработчика?</summary><p>Да. Если нужен только встроенный офлайн-навигатор (бета), пропустите шаг 4 мастера и заранее скачайте карту нужного региона.</p></details><details><summary>Почему в Google Play приложения пока нет?</summary><p>На 1 января 2027 года опубликован только Direct APK на GitHub Releases и официальном сайте. Выход в Google Play не анонсирован.</p></details></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <nav class="footer-nav" aria-label="Основное меню"><a href="/ru/why-wrong-city/">Другой город</a><a href="/ru/check-with-navigator/">Проверка</a><a href="/ru/security/">Безопасность</a><a href="/ru/privacy/">Приватность</a><a href="https://github.com/navlock-app/navlock-app.github.io" rel="me noopener noreferrer">GitHub</a><a href="https://4pda.to/forum/index.php?showtopic=1133158" rel="noopener noreferrer">4PDA</a><a href="https://t.me/navlock_app" rel="me noopener noreferrer">Telegram</a><a href="/ru/lite/">Лёгкая версия</a></nav>
+  <nav class="header-langs" aria-label="Выбор языка"><a lang="en" hreflang="en" href="/">EN</a><a lang="ru" hreflang="ru" href="/ru/" aria-current="page">RU</a><a lang="uk" hreflang="uk" href="/uk/">UK</a></nav>
+</footer>
+
+<nav class="mobile-dock" aria-label="Скачать">
+  <a class="btn btn-primary" href="https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk">Скачать APK</a>
+  <a class="btn dock-secondary" href="/ru/check-with-navigator/">Настройка</a>
+</nav>
+
+<dialog id="install" aria-labelledby="installT" data-nosnippet>
+  <button type="button" class="close" aria-label="Закрыть">×</button>
+  <h2 id="installT">Как установить NavLock 1.1.3</h2>
+  <ol class="install-steps"><li>Скачайте Direct APK по кнопке ниже (27 188 822 байт).</li><li>Если ссылка открыта внутри Telegram, перейдите в Chrome или другой браузер, чтобы загрузка не оборвалась.</li><li>Разрешите установку из браузера или файлового менеджера, когда Android спросит.</li><li>Откройте NavLock на стоянке и пройдите 6 шагов мастера.</li><li>Перед включением передачи координат прочитайте <a href="/ru/check-with-navigator/">проверку со своим навигатором</a>.</li></ol>
+  <a class="btn btn-primary" href="https://github.com/navlock-app/navlock-app.github.io/releases/latest/download/app-direct-release.apk">Скачать для Android</a>
+  <p style="margin-top:12px"><a href="/ru/security/#verify">Сверить подпись и SHA-256</a></p>
+</dialog>
+
+<dialog id="support" aria-labelledby="supportT">
+  <button type="button" class="close" aria-label="Закрыть">×</button>
+  <h2 id="supportT">Поддержать NavLock</h2>
+  <p>Сообщите об ошибке на GitHub или отправьте официальную ссылку другому водителю. Добровольный перевод доступен только в USDT:</p>
+  <p><a class="btn btn-sm" href="https://github.com/navlock-app/navlock-app.github.io/issues" rel="noopener noreferrer">Сообщить об ошибке на GitHub</a></p>
+  <div class="wallet">
+    <h3>USDT (TON)</h3>
+    <code>UQBSpcIbvM9U9k6c827cjP4OJl1rCzFMCyh-LLORP-5xT2bV</code>
+    <button type="button" class="btn btn-sm" data-copy="UQBSpcIbvM9U9k6c827cjP4OJl1rCzFMCyh-LLORP-5xT2bV">Скопировать</button>
+    <a class="btn btn-sm" href="ton://transfer/UQBSpcIbvM9U9k6c827cjP4OJl1rCzFMCyh-LLORP-5xT2bV">Открыть TON-кошелёк</a>
+  </div>
+  <div class="wallet">
+    <h3>USDT (TRC-20)</h3>
+    <code>TAiRgmVs81F7UPBJWG4jnQVvfhW934K4We</code>
+    <button type="button" class="btn btn-sm" data-copy="TAiRgmVs81F7UPBJWG4jnQVvfhW934K4We">Скопировать</button>
+  </div>
+</dialog>
+<output id="announce" aria-live="polite" data-ok="Скопировано" data-fail="Выделите и скопируйте вручную."></output>
+</body>
+</html>
