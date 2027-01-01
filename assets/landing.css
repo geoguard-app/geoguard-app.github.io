@@ -132,7 +132,14 @@ html,body{overflow-x:clip}
 .guide-links a:hover{color:var(--w)}
 @media(max-width:800px){
  .hero-trio{grid-template-columns:1fr;gap:8px}
- .proof-note{max-width:100%;margin-top:12px}
+ .s2 .sec-copy{top:82px}
+ .s2 .sec-copy h2{font-size:clamp(23px,6.1vw,34px);max-width:20ch;line-height:1.06}
+ .s2 .sec-copy p{font-size:13px;line-height:1.34;margin-top:.45em;max-width:46ch}
+ .proof-note{max-width:100%;margin-top:8px;padding:7px 9px;gap:10px}
+ .proof-note img{width:42px;border-radius:6px}
+ .proof-note span{font-size:11.5px;line-height:1.3}
+ .s2 .art .gg-pair{top:55%;height:42%;width:82%;left:9%}
+ .s2 .art .gg-phone{width:45%;max-width:200px}
 }
 @media(max-width:359px){
  .s1 .hero-copy h1{font-size:25px}
