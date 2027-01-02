@@ -24,6 +24,7 @@ NavLock is NOT affiliated with Medtronic NavLock surgical trackers, Navilock GNS
 - [Privacy Policy (EN)](https://navlock-app.github.io/privacy.html) | [UK](https://navlock-app.github.io/uk/privacy/) | [RU](https://navlock-app.github.io/ru/privacy/)
 - [GitHub Organization Profile](https://github.com/navlock-app)
 - [GitHub Releases (Latest: v1.1.3)](https://github.com/navlock-app/navlock-app.github.io/releases/latest)
+- [4PDA Official Discussion Thread (Russian)](https://4pda.to/forum/index.php?showtopic=1133158)
 - [Telegram Channel (@navlock_app)](https://t.me/navlock_app)
 
 ## Verified Release Facts (v1.1.3)
@@ -31,4 +32,4 @@ NavLock is NOT affiliated with Medtronic NavLock surgical trackers, Navilock GNS
 - Size: `27,188,822` bytes
 - File SHA-256: `21000160b1a1fec56ec1af34b50547647cf918689b3e1eac61392d4b3c994ee7`
 - Signing certificate SHA-256: `e7539e1601383ec29f548ddcdeafeb44287cd9571a7c6502fbd08dbcc9017ea2`
-- Source code: proprietary (closed source). Public GitHub repositories host only the website, documentation, and signed APK releases.
+- Source code: **NOT open-source** (closed-source proprietary). Public GitHub repositories host only the website, documentation, screenshots, and signed APK releases. GitHub's auto-generated "Source code" ZIP/tar.gz archives contain only website files, not Android source code.
