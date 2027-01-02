@@ -49,8 +49,8 @@
  }
  var pair=doc.querySelector('.gg-pair');
  if(pair){
-   var btns=pair.getElementsByTagName('button'),label=pair.querySelector('.gg-phone-label');
-   var activate=function(b){pair.setAttribute('data-active',b.getAttribute('data-focus'));for(var k=0;k<btns.length;k++)btns[k].setAttribute('aria-pressed',btns[k]===b?'true':'false');if(label)label.textContent=b.getAttribute('aria-label')};
+   var btns=pair.getElementsByTagName('button');
+   var activate=function(b){pair.setAttribute('data-active',b.getAttribute('data-focus'));for(var k=0;k<btns.length;k++)btns[k].setAttribute('aria-pressed',btns[k]===b?'true':'false')};
    for(i=0;i<btns.length;i++)(function(b){on(b,'click',function(){activate(b)});on(b,'focus',function(){activate(b)});on(b,'mouseenter',function(){if(!mob)activate(b)})})(btns[i]);
    activate(btns[1]);
  }
