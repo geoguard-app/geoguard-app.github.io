@@ -149,3 +149,23 @@ html,body{overflow-x:clip}
 
 /* Prevent Scene 2 desktop copy from colliding with phone frames */
 @media(min-width:801px){.s2 .art .gg-pair{left:52%;width:41%}}
+
+/* Minimalist Hero: large headline, single lead line, 2 buttons, quiet meta row, full relief art */
+.s1{justify-content:center;padding:clamp(76px,10vw,128px) var(--pad) clamp(92px,11vw,148px)}
+.s1 .hero-copy{width:min(100%,960px);margin-top:-4vh}
+.s1 .hero-copy h1{max-width:none;font-size:clamp(36px,5.6vw,84px);line-height:1.04;letter-spacing:-.04em}
+.s1 .hero-copy .hero-lead{margin:20px auto 30px;max-width:44ch;font-size:clamp(17px,1.55vw,23px);color:var(--s)}
+.s1 .download-wrap{gap:16px}
+.s1 .hero-links{gap:8px 22px}
+.s1 .hero-tg{font-size:14px;color:var(--gray);text-decoration:none}
+.s1 .hero-tg:hover{color:var(--w);text-decoration:underline}
+.s6 .hero-verify{margin:16px auto 0;text-align:left}
+.s6 .hero-verify p{margin:0 0 12px;font-size:13px;line-height:1.48;color:var(--s)}
+@media(max-width:800px){
+  .s1{justify-content:center;padding:84px var(--pad) 96px}
+  .s1 .hero-copy{margin-top:-2vh}
+  .s1 .hero-copy h1{font-size:clamp(34px,9.2vw,52px);line-height:1.06}
+  .s1 .hero-copy .hero-lead{font-size:16px;margin:14px auto 24px}
+  .s1 .hero-links{gap:10px 18px}
+  .s1 .hero-btn,.s1 .hero-secondary{width:min(100%,300px)}
+}
